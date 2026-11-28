@@ -324,8 +324,8 @@
     "total_count": 32
   },
   "大事": {
-    "first_promoted": "2026-10-11",
-    "total_count": 40
+    "first_promoted": "2026-11-28",
+    "total_count": 34
   },
   "神山": {
     "first_promoted": "2026-10-11",
@@ -684,8 +684,8 @@
     "total_count": 62
   },
   "系統": {
-    "first_promoted": "2026-11-02",
-    "total_count": 36
+    "first_promoted": "2026-11-28",
+    "total_count": 34
   },
   "通信": {
     "first_promoted": "2026-11-02",
@@ -856,8 +856,8 @@
     "total_count": 38
   },
   "管制": {
-    "first_promoted": "2026-11-18",
-    "total_count": 38
+    "first_promoted": "2026-11-28",
+    "total_count": 34
   },
   "盤後大漲": {
     "first_promoted": "2026-11-18",
@@ -986,5 +986,29 @@
   "一周": {
     "first_promoted": "2026-11-27",
     "total_count": 36
+  },
+  "國家隊": {
+    "first_promoted": "2026-11-28",
+    "total_count": 42
+  },
+  "股回神": {
+    "first_promoted": "2026-11-28",
+    "total_count": 42
+  },
+  "工程師": {
+    "first_promoted": "2026-11-28",
+    "total_count": 40
+  },
+  "狂賣": {
+    "first_promoted": "2026-11-28",
+    "total_count": 36
+  },
+  "經濟成長": {
+    "first_promoted": "2026-11-28",
+    "total_count": 32
+  },
+  "走向": {
+    "first_promoted": "2026-11-28",
+    "total_count": 32
   }
 }
