@@ -84,8 +84,8 @@
     "total_count": 48
   },
   "時間": {
-    "first_promoted": "2026-11-03",
-    "total_count": 36
+    "first_promoted": "2026-11-30",
+    "total_count": 34
   },
   "商業": {
     "first_promoted": "2026-09-25",
@@ -432,8 +432,8 @@
     "total_count": 30
   },
   "外資賣": {
-    "first_promoted": "2026-10-18",
-    "total_count": 36
+    "first_promoted": "2026-11-30",
+    "total_count": 34
   },
   "前三季": {
     "first_promoted": "2026-11-14",
@@ -1009,6 +1009,26 @@
   },
   "走向": {
     "first_promoted": "2026-11-28",
+    "total_count": 32
+  },
+  "選後": {
+    "first_promoted": "2026-11-30",
+    "total_count": 88
+  },
+  "收復月": {
+    "first_promoted": "2026-11-30",
+    "total_count": 36
+  },
+  "AAstocks": {
+    "first_promoted": "2026-11-30",
+    "total_count": 40
+  },
+  "韓股市": {
+    "first_promoted": "2026-11-30",
+    "total_count": 30
+  },
+  "行業": {
+    "first_promoted": "2026-11-30",
     "total_count": 32
   }
 }

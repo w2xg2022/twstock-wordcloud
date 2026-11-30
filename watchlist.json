@@ -360,9 +360,9 @@
     "days_seen": 1
   },
   "機械": {
-    "last_seen": "2026-06-26",
-    "total_count": 12,
-    "days_seen": 1
+    "last_seen": "2026-11-30",
+    "total_count": 20,
+    "days_seen": 2
   },
   "產業交流": {
     "last_seen": "2026-06-26",
@@ -445,9 +445,9 @@
     "days_seen": 2
   },
   "南電": {
-    "last_seen": "2026-06-30",
-    "total_count": 8,
-    "days_seen": 1
+    "last_seen": "2026-11-30",
+    "total_count": 18,
+    "days_seen": 2
   },
   "結盟": {
     "last_seen": "2026-09-01",
@@ -722,11 +722,6 @@
   "研院": {
     "last_seen": "2026-09-10",
     "total_count": 28,
-    "days_seen": 2
-  },
-  "行業": {
-    "last_seen": "2026-10-05",
-    "total_count": 24,
     "days_seen": 2
   },
   "台積電代工": {
@@ -1355,9 +1350,9 @@
     "days_seen": 1
   },
   "拓展": {
-    "last_seen": "2026-07-27",
-    "total_count": 16,
-    "days_seen": 1
+    "last_seen": "2026-11-30",
+    "total_count": 26,
+    "days_seen": 2
   },
   "穩健": {
     "last_seen": "2026-07-27",
@@ -1380,11 +1375,6 @@
     "days_seen": 1
   },
   "股崩跌": {
-    "last_seen": "2026-07-28",
-    "total_count": 22,
-    "days_seen": 1
-  },
-  "韓股市": {
     "last_seen": "2026-07-28",
     "total_count": 22,
     "days_seen": 1
@@ -1692,11 +1682,6 @@
   "股強彈": {
     "last_seen": "2026-08-05",
     "total_count": 20,
-    "days_seen": 1
-  },
-  "收復月": {
-    "last_seen": "2026-08-05",
-    "total_count": 18,
     "days_seen": 1
   },
   "表態": {
@@ -7264,11 +7249,6 @@
     "total_count": 16,
     "days_seen": 1
   },
-  "選後": {
-    "last_seen": "2026-11-08",
-    "total_count": 22,
-    "days_seen": 2
-  },
   "遭遇": {
     "last_seen": "2026-11-06",
     "total_count": 12,
@@ -7610,9 +7590,9 @@
     "days_seen": 1
   },
   "回頭": {
-    "last_seen": "2026-11-14",
-    "total_count": 12,
-    "days_seen": 1
+    "last_seen": "2026-11-30",
+    "total_count": 26,
+    "days_seen": 2
   },
   "NVIDIA": {
     "last_seen": "2026-11-14",
@@ -7895,9 +7875,9 @@
     "days_seen": 1
   },
   "年線": {
-    "last_seen": "2026-11-20",
-    "total_count": 14,
-    "days_seen": 1
+    "last_seen": "2026-11-30",
+    "total_count": 28,
+    "days_seen": 2
   },
   "狂殺": {
     "last_seen": "2026-11-20",
@@ -8309,11 +8289,6 @@
     "total_count": 12,
     "days_seen": 1
   },
-  "外資賣": {
-    "last_seen": "2026-11-28",
-    "total_count": 26,
-    "days_seen": 2
-  },
   "一天": {
     "last_seen": "2026-11-26",
     "total_count": 12,
@@ -8349,19 +8324,9 @@
     "total_count": 10,
     "days_seen": 1
   },
-  "時間": {
-    "last_seen": "2026-11-27",
-    "total_count": 24,
-    "days_seen": 2
-  },
   "恐陷": {
     "last_seen": "2026-11-26",
     "total_count": 10,
-    "days_seen": 1
-  },
-  "AAstocks": {
-    "last_seen": "2026-11-27",
-    "total_count": 23,
     "days_seen": 1
   },
   "財經新聞": {
@@ -8460,9 +8425,9 @@
     "days_seen": 1
   },
   "穩市": {
-    "last_seen": "2026-11-28",
-    "total_count": 14,
-    "days_seen": 1
+    "last_seen": "2026-11-30",
+    "total_count": 24,
+    "days_seen": 2
   },
   "晶片出口": {
     "last_seen": "2026-11-28",
@@ -8501,6 +8466,41 @@
   },
   "半導體出口": {
     "last_seen": "2026-11-28",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "彭金隆": {
+    "last_seen": "2026-11-30",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "選前": {
+    "last_seen": "2026-11-30",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "美團": {
+    "last_seen": "2026-11-30",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "外資狂賣": {
+    "last_seen": "2026-11-30",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "最後一": {
+    "last_seen": "2026-11-30",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "選後開": {
+    "last_seen": "2026-11-30",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "印尼": {
+    "last_seen": "2026-11-30",
     "total_count": 8,
     "days_seen": 1
   }
