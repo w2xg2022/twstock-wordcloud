@@ -752,8 +752,8 @@
     "total_count": 32
   },
   "NVDA": {
-    "first_promoted": "2026-11-26",
-    "total_count": 48
+    "first_promoted": "2026-12-02",
+    "total_count": 34
   },
   "日韓股": {
     "first_promoted": "2026-11-07",
@@ -1030,5 +1030,29 @@
   "行業": {
     "first_promoted": "2026-11-30",
     "total_count": 32
+  },
+  "巴菲特": {
+    "first_promoted": "2026-12-02",
+    "total_count": 116
+  },
+  "經濟數據": {
+    "first_promoted": "2026-12-02",
+    "total_count": 32
+  },
+  "GTC": {
+    "first_promoted": "2026-12-02",
+    "total_count": 32
+  },
+  "製造業": {
+    "first_promoted": "2026-12-02",
+    "total_count": 40
+  },
+  "傳奇": {
+    "first_promoted": "2026-12-02",
+    "total_count": 42
+  },
+  "英偉達": {
+    "first_promoted": "2026-12-02",
+    "total_count": 40
   }
 }

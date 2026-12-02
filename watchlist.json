@@ -34,11 +34,6 @@
     "total_count": 8,
     "days_seen": 1
   },
-  "製造業": {
-    "last_seen": "2026-10-24",
-    "total_count": 26,
-    "days_seen": 3
-  },
   "創歷史": {
     "last_seen": "2026-08-08",
     "total_count": 26,
@@ -1494,11 +1489,6 @@
     "total_count": 16,
     "days_seen": 1
   },
-  "傳奇": {
-    "last_seen": "2026-08-01",
-    "total_count": 28,
-    "days_seen": 1
-  },
   "半導體傳奇": {
     "last_seen": "2026-08-01",
     "total_count": 16,
@@ -2688,11 +2678,6 @@
     "last_seen": "2026-08-28",
     "total_count": 12,
     "days_seen": 1
-  },
-  "英偉達": {
-    "last_seen": "2026-11-24",
-    "total_count": 28,
-    "days_seen": 3
   },
   "加拿大": {
     "last_seen": "2026-08-28",
@@ -4347,11 +4332,6 @@
   "ProShares": {
     "last_seen": "2026-09-24",
     "total_count": 10,
-    "days_seen": 1
-  },
-  "經濟數據": {
-    "last_seen": "2026-09-24",
-    "total_count": 8,
     "days_seen": 1
   },
   "殖利率衝": {
@@ -6334,11 +6314,6 @@
     "total_count": 10,
     "days_seen": 1
   },
-  "GTC": {
-    "last_seen": "2026-10-22",
-    "total_count": 10,
-    "days_seen": 1
-  },
   "小禮物": {
     "last_seen": "2026-10-24",
     "total_count": 16,
@@ -6870,9 +6845,9 @@
     "days_seen": 1
   },
   "北市": {
-    "last_seen": "2026-11-01",
-    "total_count": 12,
-    "days_seen": 1
+    "last_seen": "2026-12-02",
+    "total_count": 28,
+    "days_seen": 2
   },
   "資金流向": {
     "last_seen": "2026-11-01",
@@ -8275,9 +8250,9 @@
     "days_seen": 1
   },
   "美國經濟數據": {
-    "last_seen": "2026-11-26",
-    "total_count": 12,
-    "days_seen": 1
+    "last_seen": "2026-12-02",
+    "total_count": 28,
+    "days_seen": 2
   },
   "強勢反彈": {
     "last_seen": "2026-11-26",
@@ -8502,6 +8477,111 @@
   "印尼": {
     "last_seen": "2026-11-30",
     "total_count": 8,
+    "days_seen": 1
+  },
+  "機器": {
+    "last_seen": "2026-12-02",
+    "total_count": 28,
+    "days_seen": 1
+  },
+  "預測": {
+    "last_seen": "2026-12-02",
+    "total_count": 28,
+    "days_seen": 1
+  },
+  "聽證": {
+    "last_seen": "2026-12-02",
+    "total_count": 24,
+    "days_seen": 1
+  },
+  "比亞迪": {
+    "last_seen": "2026-12-02",
+    "total_count": 22,
+    "days_seen": 1
+  },
+  "漲逾千點": {
+    "last_seen": "2026-12-02",
+    "total_count": 20,
+    "days_seen": 1
+  },
+  "重磅": {
+    "last_seen": "2026-12-02",
+    "total_count": 18,
+    "days_seen": 1
+  },
+  "波克夏": {
+    "last_seen": "2026-12-02",
+    "total_count": 16,
+    "days_seen": 1
+  },
+  "達攜": {
+    "last_seen": "2026-12-02",
+    "total_count": 16,
+    "days_seen": 1
+  },
+  "高階": {
+    "last_seen": "2026-12-02",
+    "total_count": 16,
+    "days_seen": 1
+  },
+  "攻擊": {
+    "last_seen": "2026-12-02",
+    "total_count": 16,
+    "days_seen": 1
+  },
+  "遭逢": {
+    "last_seen": "2026-12-02",
+    "total_count": 16,
+    "days_seen": 1
+  },
+  "發出": {
+    "last_seen": "2026-12-02",
+    "total_count": 16,
+    "days_seen": 1
+  },
+  "全球半導體": {
+    "last_seen": "2026-12-02",
+    "total_count": 14,
+    "days_seen": 1
+  },
+  "族群強勢": {
+    "last_seen": "2026-12-02",
+    "total_count": 14,
+    "days_seen": 1
+  },
+  "千點後": {
+    "last_seen": "2026-12-02",
+    "total_count": 14,
+    "days_seen": 1
+  },
+  "股價飆": {
+    "last_seen": "2026-12-02",
+    "total_count": 14,
+    "days_seen": 1
+  },
+  "回顧": {
+    "last_seen": "2026-12-02",
+    "total_count": 14,
+    "days_seen": 1
+  },
+  "熱門": {
+    "last_seen": "2026-12-02",
+    "total_count": 14,
+    "days_seen": 1
+  },
+  "AAstocks": {
+    "last_seen": "2026-12-02",
+    "total_count": 14,
+    "days_seen": 1
+  },
+  "發出起漲訊號": {
+    "last_seen": "2026-12-02",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "注意股": {
+    "last_seen": "2026-12-02",
+    "total_count": 12,
     "days_seen": 1
   }
 }

@@ -1,640 +1,640 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-02",
   "windows": {
     "3": [
       {
         "rank": 1,
         "word": "PCB",
-        "count": 8,
-        "change": 0,
-        "days_on_chart": 146
+        "count": 17,
+        "change": 4,
+        "days_on_chart": 147
       },
       {
         "rank": 2,
-        "word": "記憶體",
-        "count": 7,
-        "change": 0,
-        "days_on_chart": 163
+        "word": "SpaceX",
+        "count": 16,
+        "change": 6,
+        "days_on_chart": 136
       },
       {
         "rank": 3,
-        "word": "無人機",
-        "count": 7,
-        "change": 4,
-        "days_on_chart": 140
+        "word": "機器人",
+        "count": 13,
+        "change": 0,
+        "days_on_chart": 152
       },
       {
         "rank": 4,
-        "word": "SpaceX",
-        "count": 7,
-        "change": -1,
-        "days_on_chart": 135
+        "word": "能源",
+        "count": 12,
+        "change": 6,
+        "days_on_chart": 155
       },
       {
         "rank": 5,
-        "word": "光通訊",
-        "count": 6,
-        "change": 9,
-        "days_on_chart": 133
+        "word": "黃金",
+        "count": 11,
+        "change": 4,
+        "days_on_chart": 163
       },
       {
         "rank": 6,
-        "word": "生技",
-        "count": 6,
-        "change": 3,
-        "days_on_chart": 132
-      },
-      {
-        "rank": 7,
-        "word": "法說",
-        "count": 6,
-        "change": -2,
+        "word": "AI晶片",
+        "count": 10,
+        "change": 6,
         "days_on_chart": 143
       },
       {
+        "rank": 7,
+        "word": "記憶體",
+        "count": 10,
+        "change": 7,
+        "days_on_chart": 164
+      },
+      {
         "rank": 8,
-        "word": "機器人",
-        "count": 5,
-        "change": -2,
-        "days_on_chart": 151
+        "word": "低軌道衛星",
+        "count": 10,
+        "change": -1,
+        "days_on_chart": 103
       },
       {
         "rank": 9,
-        "word": "能源",
-        "count": 5,
-        "change": -1,
-        "days_on_chart": 154
+        "word": "光通訊",
+        "count": 8,
+        "change": -8,
+        "days_on_chart": 134
       },
       {
         "rank": 10,
-        "word": "晶圓代工",
-        "count": 4,
-        "change": 1,
-        "days_on_chart": 91
+        "word": "資料中心",
+        "count": 8,
+        "change": 9,
+        "days_on_chart": 139
       },
       {
         "rank": 11,
-        "word": "低軌道衛星",
-        "count": 4,
-        "change": -7,
-        "days_on_chart": 102
+        "word": "ASIC",
+        "count": 7,
+        "change": -9,
+        "days_on_chart": 105
       },
       {
         "rank": 12,
-        "word": "黃金",
-        "count": 4,
-        "change": 4,
-        "days_on_chart": 162
+        "word": "IC載板",
+        "count": 7,
+        "change": "首次入榜",
+        "days_on_chart": 125
       },
       {
         "rank": 13,
-        "word": "ASIC",
-        "count": 4,
-        "change": -1,
-        "days_on_chart": 104
+        "word": "面板",
+        "count": 6,
+        "change": "首次入榜",
+        "days_on_chart": 115
       },
       {
         "rank": 14,
-        "word": "AI晶片",
-        "count": 3,
-        "change": 5,
-        "days_on_chart": 142
+        "word": "矽光子",
+        "count": 5,
+        "change": 6,
+        "days_on_chart": 107
       },
       {
         "rank": 15,
-        "word": "資料中心",
-        "count": 3,
-        "change": 0,
-        "days_on_chart": 138
+        "word": "Fed",
+        "count": 5,
+        "change": 7,
+        "days_on_chart": 146
       },
       {
         "rank": 16,
-        "word": "AI伺服器",
-        "count": 2,
-        "change": 2,
-        "days_on_chart": 140
+        "word": "新藥",
+        "count": 5,
+        "change": "首次入榜",
+        "days_on_chart": 95
       },
       {
         "rank": 17,
-        "word": "HBM",
-        "count": 2,
-        "change": -4,
-        "days_on_chart": 82
+        "word": "晶圓代工",
+        "count": 4,
+        "change": -6,
+        "days_on_chart": 92
       },
       {
         "rank": 18,
-        "word": "軍工",
-        "count": 2,
-        "change": 2,
-        "days_on_chart": 90
+        "word": "無人機",
+        "count": 4,
+        "change": -12,
+        "days_on_chart": 141
       },
       {
         "rank": 19,
-        "word": "國防產業",
-        "count": 2,
-        "change": "重新入榜",
-        "days_on_chart": 25
+        "word": "生技",
+        "count": 4,
+        "change": -15,
+        "days_on_chart": 133
       },
       {
         "rank": 20,
-        "word": "矽光子",
-        "count": 2,
-        "change": 7,
-        "days_on_chart": 106
+        "word": "法說",
+        "count": 4,
+        "change": 3,
+        "days_on_chart": 144
       },
       {
         "rank": 21,
-        "word": "面板",
-        "count": 2,
-        "change": 1,
-        "days_on_chart": 114
+        "word": "ABF載板",
+        "count": 3,
+        "change": "首次入榜",
+        "days_on_chart": 67
       },
       {
         "rank": 22,
-        "word": "Fed",
-        "count": 2,
-        "change": 1,
-        "days_on_chart": 145
+        "word": "AIPC",
+        "count": 3,
+        "change": "首次入榜",
+        "days_on_chart": 30
       },
       {
         "rank": 23,
-        "word": "先進封裝",
-        "count": 1,
-        "change": "重新入榜",
-        "days_on_chart": 145
+        "word": "太陽能",
+        "count": 3,
+        "change": "首次入榜",
+        "days_on_chart": 66
       },
       {
         "rank": 24,
-        "word": "AIPC",
-        "count": 1,
-        "change": "重新入榜",
-        "days_on_chart": 29
+        "word": "電網",
+        "count": 2,
+        "change": -6,
+        "days_on_chart": 53
       },
       {
         "rank": 25,
-        "word": "DRAM",
-        "count": 1,
-        "change": "重新入榜",
-        "days_on_chart": 90
+        "word": "散熱",
+        "count": 2,
+        "change": -4,
+        "days_on_chart": 125
       },
       {
         "rank": 26,
-        "word": "非地面網路",
-        "count": 1,
-        "change": "重新入榜",
-        "days_on_chart": 7
+        "word": "DRAM",
+        "count": 2,
+        "change": "首次入榜",
+        "days_on_chart": 91
       },
       {
         "rank": 27,
         "word": "電動車",
-        "count": 1,
-        "change": "重新入榜",
-        "days_on_chart": 97
+        "count": 2,
+        "change": "首次入榜",
+        "days_on_chart": 98
       },
       {
         "rank": 28,
-        "word": "太陽能",
+        "word": "HBM",
         "count": 1,
-        "change": -3,
-        "days_on_chart": 65
+        "change": -15,
+        "days_on_chart": 82
       },
       {
         "rank": 29,
-        "word": "新藥",
+        "word": "國防產業",
         "count": 1,
-        "change": -1,
-        "days_on_chart": 94
+        "change": -14,
+        "days_on_chart": 25
       },
       {
         "rank": 30,
-        "word": "加密貨幣",
+        "word": "人形機器人",
         "count": 1,
-        "change": "重新入榜",
-        "days_on_chart": 27
+        "change": -14,
+        "days_on_chart": 72
       }
     ],
     "7": [
       {
         "rank": 1,
         "word": "PCB",
-        "count": 36,
-        "change": 1,
-        "days_on_chart": 146
+        "count": 43,
+        "change": 0,
+        "days_on_chart": 147
       },
       {
         "rank": 2,
         "word": "記憶體",
+        "count": 35,
+        "change": 0,
+        "days_on_chart": 164
+      },
+      {
+        "rank": 3,
+        "word": "SpaceX",
         "count": 32,
+        "change": 1,
+        "days_on_chart": 136
+      },
+      {
+        "rank": 4,
+        "word": "低軌道衛星",
+        "count": 26,
+        "change": -1,
+        "days_on_chart": 103
+      },
+      {
+        "rank": 5,
+        "word": "機器人",
+        "count": 22,
+        "change": 5,
+        "days_on_chart": 152
+      },
+      {
+        "rank": 6,
+        "word": "能源",
+        "count": 21,
+        "change": 3,
+        "days_on_chart": 155
+      },
+      {
+        "rank": 7,
+        "word": "黃金",
+        "count": 20,
         "change": -1,
         "days_on_chart": 163
       },
       {
-        "rank": 3,
-        "word": "低軌道衛星",
-        "count": 21,
-        "change": 0,
-        "days_on_chart": 102
-      },
-      {
-        "rank": 4,
-        "word": "機器人",
-        "count": 21,
-        "change": 0,
-        "days_on_chart": 151
-      },
-      {
-        "rank": 5,
-        "word": "黃金",
-        "count": 18,
-        "change": 0,
-        "days_on_chart": 162
-      },
-      {
-        "rank": 6,
-        "word": "法說",
-        "count": 18,
-        "change": 0,
-        "days_on_chart": 143
-      },
-      {
-        "rank": 7,
-        "word": "SpaceX",
-        "count": 18,
-        "change": 2,
-        "days_on_chart": 135
-      },
-      {
         "rank": 8,
-        "word": "生技",
-        "count": 17,
+        "word": "資料中心",
+        "count": 18,
         "change": 0,
-        "days_on_chart": 132
+        "days_on_chart": 139
       },
       {
         "rank": 9,
-        "word": "資料中心",
-        "count": 15,
-        "change": -2,
-        "days_on_chart": 138
+        "word": "法說",
+        "count": 18,
+        "change": -4,
+        "days_on_chart": 144
       },
       {
         "rank": 10,
-        "word": "能源",
-        "count": 14,
-        "change": 1,
-        "days_on_chart": 154
+        "word": "AI晶片",
+        "count": 15,
+        "change": 7,
+        "days_on_chart": 143
       },
       {
         "rank": 11,
-        "word": "無人機",
-        "count": 12,
-        "change": 1,
-        "days_on_chart": 140
+        "word": "ASIC",
+        "count": 13,
+        "change": 3,
+        "days_on_chart": 105
       },
       {
         "rank": 12,
-        "word": "ASIC",
-        "count": 11,
-        "change": 3,
-        "days_on_chart": 104
+        "word": "無人機",
+        "count": 13,
+        "change": 0,
+        "days_on_chart": 141
       },
       {
         "rank": 13,
-        "word": "矽光子",
-        "count": 11,
-        "change": 1,
-        "days_on_chart": 106
+        "word": "Fed",
+        "count": 13,
+        "change": -2,
+        "days_on_chart": 146
       },
       {
         "rank": 14,
-        "word": "Fed",
-        "count": 11,
-        "change": -4,
-        "days_on_chart": 145
-      },
-      {
-        "rank": 15,
-        "word": "AI伺服器",
-        "count": 10,
-        "change": -2,
-        "days_on_chart": 140
-      },
-      {
-        "rank": 16,
-        "word": "光通訊",
-        "count": 9,
-        "change": 7,
+        "word": "生技",
+        "count": 12,
+        "change": -7,
         "days_on_chart": 133
       },
       {
+        "rank": 15,
+        "word": "光通訊",
+        "count": 12,
+        "change": 0,
+        "days_on_chart": 134
+      },
+      {
+        "rank": 16,
+        "word": "IC載板",
+        "count": 9,
+        "change": 10,
+        "days_on_chart": 125
+      },
+      {
         "rank": 17,
-        "word": "AI晶片",
-        "count": 7,
-        "change": 2,
-        "days_on_chart": 142
+        "word": "面板",
+        "count": 9,
+        "change": 13,
+        "days_on_chart": 115
       },
       {
         "rank": 18,
-        "word": "散熱",
-        "count": 7,
-        "change": -1,
-        "days_on_chart": 124
+        "word": "矽光子",
+        "count": 8,
+        "change": -5,
+        "days_on_chart": 107
       },
       {
         "rank": 19,
         "word": "晶圓代工",
-        "count": 6,
-        "change": 6,
-        "days_on_chart": 91
+        "count": 8,
+        "change": 2,
+        "days_on_chart": 92
       },
       {
         "rank": 20,
-        "word": "電動車",
-        "count": 6,
-        "change": 0,
-        "days_on_chart": 97
+        "word": "新藥",
+        "count": 7,
+        "change": 3,
+        "days_on_chart": 95
       },
       {
         "rank": 21,
-        "word": "人形機器人",
-        "count": 6,
-        "change": -5,
-        "days_on_chart": 72
+        "word": "散熱",
+        "count": 7,
+        "change": -3,
+        "days_on_chart": 125
       },
       {
         "rank": 22,
-        "word": "被動元件",
-        "count": 5,
-        "change": 4,
-        "days_on_chart": 110
+        "word": "AI伺服器",
+        "count": 6,
+        "change": -6,
+        "days_on_chart": 141
       },
       {
         "rank": 23,
         "word": "CoWoS",
         "count": 5,
-        "change": 4,
+        "change": -3,
         "days_on_chart": 84
       },
       {
         "rank": 24,
-        "word": "HBM",
+        "word": "DRAM",
         "count": 5,
-        "change": -6,
-        "days_on_chart": 82
+        "change": 3,
+        "days_on_chart": 91
       },
       {
         "rank": 25,
-        "word": "先進封裝",
-        "count": 4,
-        "change": 4,
-        "days_on_chart": 145
+        "word": "HBM",
+        "count": 5,
+        "change": -3,
+        "days_on_chart": 82
       },
       {
         "rank": 26,
-        "word": "IC載板",
-        "count": 4,
-        "change": -5,
-        "days_on_chart": 124
+        "word": "太陽能",
+        "count": 5,
+        "change": "重新入榜",
+        "days_on_chart": 66
       },
       {
         "rank": 27,
-        "word": "軍工",
+        "word": "電動車",
         "count": 4,
-        "change": -5,
-        "days_on_chart": 90
+        "change": -8,
+        "days_on_chart": 98
       },
       {
         "rank": 28,
-        "word": "新藥",
+        "word": "被動元件",
         "count": 4,
         "change": -4,
-        "days_on_chart": 94
+        "days_on_chart": 110
       },
       {
         "rank": 29,
-        "word": "DRAM",
-        "count": 3,
-        "change": 1,
-        "days_on_chart": 90
+        "word": "人形機器人",
+        "count": 4,
+        "change": -4,
+        "days_on_chart": 72
       },
       {
         "rank": 30,
-        "word": "高股息ETF",
-        "count": 3,
-        "change": -2,
-        "days_on_chart": 58
+        "word": "AIPC",
+        "count": 4,
+        "change": "重新入榜",
+        "days_on_chart": 30
       }
     ],
     "15": [
       {
         "rank": 1,
-        "word": "黃金",
+        "word": "記憶體",
         "count": 61,
         "change": 1,
-        "days_on_chart": 162
+        "days_on_chart": 164
       },
       {
         "rank": 2,
         "word": "PCB",
-        "count": 60,
-        "change": -1,
-        "days_on_chart": 146
+        "count": 61,
+        "change": 1,
+        "days_on_chart": 147
       },
       {
         "rank": 3,
-        "word": "記憶體",
-        "count": 56,
-        "change": 0,
+        "word": "黃金",
+        "count": 59,
+        "change": -2,
         "days_on_chart": 163
       },
       {
         "rank": 4,
-        "word": "機器人",
-        "count": 42,
+        "word": "能源",
+        "count": 45,
         "change": 0,
-        "days_on_chart": 151
+        "days_on_chart": 155
       },
       {
         "rank": 5,
-        "word": "能源",
-        "count": 39,
-        "change": 1,
-        "days_on_chart": 154
+        "word": "機器人",
+        "count": 44,
+        "change": 0,
+        "days_on_chart": 152
       },
       {
         "rank": 6,
-        "word": "法說",
-        "count": 36,
-        "change": -1,
-        "days_on_chart": 143
+        "word": "低軌道衛星",
+        "count": 42,
+        "change": 0,
+        "days_on_chart": 103
       },
       {
         "rank": 7,
-        "word": "Fed",
-        "count": 34,
-        "change": 0,
-        "days_on_chart": 145
+        "word": "SpaceX",
+        "count": 40,
+        "change": 2,
+        "days_on_chart": 136
       },
       {
         "rank": 8,
-        "word": "低軌道衛星",
-        "count": 34,
+        "word": "資料中心",
+        "count": 35,
         "change": 2,
-        "days_on_chart": 102
+        "days_on_chart": 139
       },
       {
         "rank": 9,
-        "word": "資料中心",
-        "count": 33,
+        "word": "法說",
+        "count": 35,
         "change": -1,
-        "days_on_chart": 138
+        "days_on_chart": 144
       },
       {
         "rank": 10,
         "word": "AI晶片",
-        "count": 32,
-        "change": -1,
-        "days_on_chart": 142
+        "count": 33,
+        "change": 1,
+        "days_on_chart": 143
       },
       {
         "rank": 11,
-        "word": "SpaceX",
-        "count": 32,
-        "change": 0,
-        "days_on_chart": 135
+        "word": "Fed",
+        "count": 33,
+        "change": -4,
+        "days_on_chart": 146
       },
       {
         "rank": 12,
         "word": "生技",
-        "count": 29,
-        "change": 1,
-        "days_on_chart": 132
+        "count": 28,
+        "change": 0,
+        "days_on_chart": 133
       },
       {
         "rank": 13,
         "word": "ASIC",
-        "count": 27,
-        "change": -1,
-        "days_on_chart": 104
+        "count": 18,
+        "change": 0,
+        "days_on_chart": 105
       },
       {
         "rank": 14,
         "word": "無人機",
         "count": 18,
         "change": 1,
-        "days_on_chart": 140
+        "days_on_chart": 141
       },
       {
         "rank": 15,
-        "word": "光通訊",
-        "count": 16,
-        "change": 6,
-        "days_on_chart": 133
+        "word": "矽光子",
+        "count": 18,
+        "change": 2,
+        "days_on_chart": 107
       },
       {
         "rank": 16,
-        "word": "矽光子",
-        "count": 16,
-        "change": 1,
-        "days_on_chart": 106
+        "word": "光通訊",
+        "count": 17,
+        "change": 0,
+        "days_on_chart": 134
       },
       {
         "rank": 17,
         "word": "AI伺服器",
         "count": 16,
         "change": -3,
-        "days_on_chart": 140
+        "days_on_chart": 141
       },
       {
         "rank": 18,
-        "word": "先進封裝",
-        "count": 14,
-        "change": -2,
-        "days_on_chart": 145
+        "word": "IC載板",
+        "count": 15,
+        "change": 3,
+        "days_on_chart": 125
       },
       {
         "rank": 19,
-        "word": "IC載板",
-        "count": 12,
+        "word": "電動車",
+        "count": 14,
         "change": -1,
-        "days_on_chart": 124
+        "days_on_chart": 98
       },
       {
         "rank": 20,
-        "word": "電動車",
-        "count": 12,
-        "change": -1,
-        "days_on_chart": 97
+        "word": "晶圓代工",
+        "count": 13,
+        "change": 0,
+        "days_on_chart": 92
       },
       {
         "rank": 21,
-        "word": "散熱",
-        "count": 11,
-        "change": -1,
-        "days_on_chart": 124
+        "word": "新藥",
+        "count": 12,
+        "change": 6,
+        "days_on_chart": 95
       },
       {
         "rank": 22,
-        "word": "晶圓代工",
-        "count": 11,
-        "change": 0,
-        "days_on_chart": 91
+        "word": "面板",
+        "count": 12,
+        "change": 2,
+        "days_on_chart": 115
       },
       {
         "rank": 23,
-        "word": "人形機器人",
-        "count": 10,
-        "change": 2,
-        "days_on_chart": 72
+        "word": "先進封裝",
+        "count": 11,
+        "change": -4,
+        "days_on_chart": 146
       },
       {
         "rank": 24,
-        "word": "CoWoS",
-        "count": 9,
-        "change": -1,
-        "days_on_chart": 84
+        "word": "散熱",
+        "count": 11,
+        "change": -2,
+        "days_on_chart": 125
       },
       {
         "rank": 25,
-        "word": "新藥",
-        "count": 9,
-        "change": -1,
-        "days_on_chart": 94
+        "word": "人形機器人",
+        "count": 10,
+        "change": -2,
+        "days_on_chart": 72
       },
       {
         "rank": 26,
-        "word": "面板",
+        "word": "CoWoS",
         "count": 8,
-        "change": 0,
-        "days_on_chart": 114
+        "change": -1,
+        "days_on_chart": 84
       },
       {
         "rank": 27,
         "word": "HBM",
         "count": 8,
-        "change": 2,
+        "change": -1,
         "days_on_chart": 82
       },
       {
         "rank": 28,
-        "word": "玻璃基板",
+        "word": "太陽能",
         "count": 7,
-        "change": -1,
+        "change": "重新入榜",
         "days_on_chart": 66
       },
       {
         "rank": 29,
-        "word": "CoPoS",
-        "count": 7,
+        "word": "軍工",
+        "count": 6,
         "change": -1,
-        "days_on_chart": 50
+        "days_on_chart": 90
       },
       {
         "rank": 30,
-        "word": "軍工",
+        "word": "高股息ETF",
         "count": 6,
-        "change": "重新入榜",
-        "days_on_chart": 90
+        "change": -1,
+        "days_on_chart": 58
       }
     ]
   }
