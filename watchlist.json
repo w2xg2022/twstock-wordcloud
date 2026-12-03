@@ -215,9 +215,9 @@
     "days_seen": 1
   },
   "斯達克": {
-    "last_seen": "2026-11-12",
-    "total_count": 16,
-    "days_seen": 2
+    "last_seen": "2026-12-03",
+    "total_count": 28,
+    "days_seen": 3
   },
   "投資熱": {
     "last_seen": "2026-06-22",
@@ -238,11 +238,6 @@
     "last_seen": "2026-06-23",
     "total_count": 16,
     "days_seen": 1
-  },
-  "量子": {
-    "last_seen": "2026-06-24",
-    "total_count": 24,
-    "days_seen": 2
   },
   "創高後": {
     "last_seen": "2026-06-23",
@@ -935,9 +930,9 @@
     "days_seen": 2
   },
   "週三": {
-    "last_seen": "2026-07-16",
-    "total_count": 16,
-    "days_seen": 1
+    "last_seen": "2026-12-03",
+    "total_count": 28,
+    "days_seen": 2
   },
   "史上最慘": {
     "last_seen": "2026-07-17",
@@ -2065,9 +2060,9 @@
     "days_seen": 2
   },
   "iThome": {
-    "last_seen": "2026-08-13",
-    "total_count": 13,
-    "days_seen": 1
+    "last_seen": "2026-12-03",
+    "total_count": 25,
+    "days_seen": 2
   },
   "二季度": {
     "last_seen": "2026-08-14",
@@ -2669,11 +2664,6 @@
     "total_count": 18,
     "days_seen": 1
   },
-  "Salesforce": {
-    "last_seen": "2026-08-30",
-    "total_count": 26,
-    "days_seen": 2
-  },
   "MRVL": {
     "last_seen": "2026-08-28",
     "total_count": 12,
@@ -2999,11 +2989,6 @@
     "total_count": 10,
     "days_seen": 1
   },
-  "Snowflake": {
-    "last_seen": "2026-09-03",
-    "total_count": 10,
-    "days_seen": 1
-  },
   "需求半年": {
     "last_seen": "2026-09-03",
     "total_count": 8,
@@ -3068,11 +3053,6 @@
     "last_seen": "2026-09-04",
     "total_count": 12,
     "days_seen": 1
-  },
-  "軟體": {
-    "last_seen": "2026-10-22",
-    "total_count": 24,
-    "days_seen": 2
   },
   "Zscaler": {
     "last_seen": "2026-11-21",
@@ -5094,11 +5074,6 @@
     "total_count": 26,
     "days_seen": 1
   },
-  "台光電": {
-    "last_seen": "2026-10-06",
-    "total_count": 20,
-    "days_seen": 1
-  },
   "五萬": {
     "last_seen": "2026-10-06",
     "total_count": 20,
@@ -6463,11 +6438,6 @@
     "last_seen": "2026-10-26",
     "total_count": 8,
     "days_seen": 1
-  },
-  "股異動丨": {
-    "last_seen": "2026-10-30",
-    "total_count": 26,
-    "days_seen": 2
   },
   "恐補跌": {
     "last_seen": "2026-10-26",
@@ -8484,16 +8454,6 @@
     "total_count": 28,
     "days_seen": 1
   },
-  "預測": {
-    "last_seen": "2026-12-02",
-    "total_count": 28,
-    "days_seen": 1
-  },
-  "聽證": {
-    "last_seen": "2026-12-02",
-    "total_count": 24,
-    "days_seen": 1
-  },
   "比亞迪": {
     "last_seen": "2026-12-02",
     "total_count": 22,
@@ -8524,11 +8484,6 @@
     "total_count": 16,
     "days_seen": 1
   },
-  "攻擊": {
-    "last_seen": "2026-12-02",
-    "total_count": 16,
-    "days_seen": 1
-  },
   "遭逢": {
     "last_seen": "2026-12-02",
     "total_count": 16,
@@ -8540,11 +8495,6 @@
     "days_seen": 1
   },
   "全球半導體": {
-    "last_seen": "2026-12-02",
-    "total_count": 14,
-    "days_seen": 1
-  },
-  "族群強勢": {
     "last_seen": "2026-12-02",
     "total_count": 14,
     "days_seen": 1
@@ -8569,11 +8519,6 @@
     "total_count": 14,
     "days_seen": 1
   },
-  "AAstocks": {
-    "last_seen": "2026-12-02",
-    "total_count": 14,
-    "days_seen": 1
-  },
   "發出起漲訊號": {
     "last_seen": "2026-12-02",
     "total_count": 12,
@@ -8582,6 +8527,86 @@
   "注意股": {
     "last_seen": "2026-12-02",
     "total_count": 12,
+    "days_seen": 1
+  },
+  "電源": {
+    "last_seen": "2026-12-03",
+    "total_count": 22,
+    "days_seen": 1
+  },
+  "野村": {
+    "last_seen": "2026-12-03",
+    "total_count": 18,
+    "days_seen": 1
+  },
+  "生醫產業": {
+    "last_seen": "2026-12-03",
+    "total_count": 16,
+    "days_seen": 1
+  },
+  "走弱": {
+    "last_seen": "2026-12-03",
+    "total_count": 16,
+    "days_seen": 1
+  },
+  "SNOW": {
+    "last_seen": "2026-12-03",
+    "total_count": 16,
+    "days_seen": 1
+  },
+  "翻紅漲": {
+    "last_seen": "2026-12-03",
+    "total_count": 14,
+    "days_seen": 1
+  },
+  "內容": {
+    "last_seen": "2026-12-03",
+    "total_count": 14,
+    "days_seen": 1
+  },
+  "Rapidus": {
+    "last_seen": "2026-12-03",
+    "total_count": 14,
+    "days_seen": 1
+  },
+  "智慧醫療": {
+    "last_seen": "2026-12-03",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "走向": {
+    "last_seen": "2026-12-03",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "完成": {
+    "last_seen": "2026-12-03",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "CRM": {
+    "last_seen": "2026-12-03",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "Labs": {
+    "last_seen": "2026-12-03",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "NVDA": {
+    "last_seen": "2026-12-03",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "帶動盤後": {
+    "last_seen": "2026-12-03",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "經濟數據": {
+    "last_seen": "2026-12-03",
+    "total_count": 10,
     "days_seen": 1
   }
 }
