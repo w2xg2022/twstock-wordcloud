@@ -100,8 +100,8 @@
     "total_count": 32
   },
   "上漲": {
-    "first_promoted": "2026-10-24",
-    "total_count": 40
+    "first_promoted": "2026-12-04",
+    "total_count": 30
   },
   "北水": {
     "first_promoted": "2026-09-26",
@@ -332,8 +332,8 @@
     "total_count": 30
   },
   "走弱": {
-    "first_promoted": "2026-11-20",
-    "total_count": 36
+    "first_promoted": "2026-12-04",
+    "total_count": 32
   },
   "金流": {
     "first_promoted": "2026-10-12",
@@ -536,7 +536,7 @@
     "total_count": 34
   },
   "貨幣": {
-    "first_promoted": "2026-10-22",
+    "first_promoted": "2026-12-04",
     "total_count": 32
   },
   "運動會": {
@@ -1089,6 +1089,22 @@
   },
   "量子": {
     "first_promoted": "2026-12-03",
+    "total_count": 38
+  },
+  "MINIMAX": {
+    "first_promoted": "2026-12-04",
+    "total_count": 36
+  },
+  "財經新聞": {
+    "first_promoted": "2026-12-04",
+    "total_count": 33
+  },
+  "主席": {
+    "first_promoted": "2026-12-04",
+    "total_count": 30
+  },
+  "沃什": {
+    "first_promoted": "2026-12-04",
     "total_count": 38
   }
 }

@@ -124,11 +124,6 @@
     "total_count": 8,
     "days_seen": 1
   },
-  "主席": {
-    "last_seen": "2026-10-16",
-    "total_count": 18,
-    "days_seen": 2
-  },
   "引擎": {
     "last_seen": "2026-11-17",
     "total_count": 16,
@@ -260,9 +255,9 @@
     "days_seen": 1
   },
   "財經皓角": {
-    "last_seen": "2026-06-23",
-    "total_count": 8,
-    "days_seen": 1
+    "last_seen": "2026-12-04",
+    "total_count": 16,
+    "days_seen": 2
   },
   "葛林斯潘": {
     "last_seen": "2026-06-23",
@@ -1280,9 +1275,9 @@
     "days_seen": 2
   },
   "事件": {
-    "last_seen": "2026-11-16",
-    "total_count": 18,
-    "days_seen": 2
+    "last_seen": "2026-12-04",
+    "total_count": 28,
+    "days_seen": 3
   },
   "線仍": {
     "last_seen": "2026-07-26",
@@ -1620,9 +1615,9 @@
     "days_seen": 1
   },
   "投資者": {
-    "last_seen": "2026-08-03",
-    "total_count": 10,
-    "days_seen": 1
+    "last_seen": "2026-12-04",
+    "total_count": 20,
+    "days_seen": 2
   },
   "結束": {
     "last_seen": "2026-08-03",
@@ -1710,11 +1705,6 @@
     "days_seen": 1
   },
   "不只": {
-    "last_seen": "2026-08-06",
-    "total_count": 18,
-    "days_seen": 1
-  },
-  "MINIMAX": {
     "last_seen": "2026-08-06",
     "total_count": 18,
     "days_seen": 1
@@ -2678,11 +2668,6 @@
     "last_seen": "2026-08-29",
     "total_count": 26,
     "days_seen": 2
-  },
-  "沃什": {
-    "last_seen": "2026-08-29",
-    "total_count": 28,
-    "days_seen": 1
   },
   "演說": {
     "last_seen": "2026-08-29",
@@ -4680,9 +4665,9 @@
     "days_seen": 1
   },
   "券商": {
-    "last_seen": "2026-09-30",
-    "total_count": 16,
-    "days_seen": 1
+    "last_seen": "2026-12-04",
+    "total_count": 28,
+    "days_seen": 2
   },
   "鳳凰城": {
     "last_seen": "2026-11-02",
@@ -6594,11 +6579,6 @@
     "total_count": 8,
     "days_seen": 1
   },
-  "貨幣": {
-    "last_seen": "2026-11-06",
-    "total_count": 16,
-    "days_seen": 2
-  },
   "上銀": {
     "last_seen": "2026-10-28",
     "total_count": 8,
@@ -8274,11 +8254,6 @@
     "total_count": 10,
     "days_seen": 1
   },
-  "財經新聞": {
-    "last_seen": "2026-11-27",
-    "total_count": 16,
-    "days_seen": 1
-  },
   "減碼": {
     "last_seen": "2026-11-27",
     "total_count": 14,
@@ -8544,11 +8519,6 @@
     "total_count": 16,
     "days_seen": 1
   },
-  "走弱": {
-    "last_seen": "2026-12-03",
-    "total_count": 16,
-    "days_seen": 1
-  },
   "SNOW": {
     "last_seen": "2026-12-03",
     "total_count": 16,
@@ -8605,8 +8575,98 @@
     "days_seen": 1
   },
   "經濟數據": {
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
+    "total_count": 20,
+    "days_seen": 2
+  },
+  "量子": {
+    "last_seen": "2026-12-04",
+    "total_count": 28,
+    "days_seen": 1
+  },
+  "AAstocks": {
+    "last_seen": "2026-12-04",
+    "total_count": 23,
+    "days_seen": 1
+  },
+  "聽證": {
+    "last_seen": "2026-12-04",
+    "total_count": 16,
+    "days_seen": 1
+  },
+  "資安股逆勢": {
+    "last_seen": "2026-12-04",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "交易時間": {
+    "last_seen": "2026-12-04",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "族群拉回": {
+    "last_seen": "2026-12-04",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "加密技術": {
+    "last_seen": "2026-12-04",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "港股市": {
+    "last_seen": "2026-12-04",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "作證": {
+    "last_seen": "2026-12-04",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "族群強勢": {
+    "last_seen": "2026-12-04",
     "total_count": 10,
+    "days_seen": 1
+  },
+  "軟體": {
+    "last_seen": "2026-12-04",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "系統": {
+    "last_seen": "2026-12-04",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "擴建": {
+    "last_seen": "2026-12-04",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "TEL": {
+    "last_seen": "2026-12-04",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "讚美國經濟": {
+    "last_seen": "2026-12-04",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "亞股走勢": {
+    "last_seen": "2026-12-04",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "財經時事": {
+    "last_seen": "2026-12-04",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "經濟強勁": {
+    "last_seen": "2026-12-04",
+    "total_count": 8,
     "days_seen": 1
   }
 }
