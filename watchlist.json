@@ -114,11 +114,6 @@
     "total_count": 8,
     "days_seen": 1
   },
-  "與產業": {
-    "last_seen": "2026-11-25",
-    "total_count": 28,
-    "days_seen": 3
-  },
   "是這": {
     "last_seen": "2026-06-17",
     "total_count": 8,
@@ -1785,9 +1780,9 @@
     "days_seen": 1
   },
   "非農意外": {
-    "last_seen": "2026-08-08",
-    "total_count": 14,
-    "days_seen": 1
+    "last_seen": "2026-12-05",
+    "total_count": 28,
+    "days_seen": 2
   },
   "籃球賽": {
     "last_seen": "2026-08-08",
@@ -4514,11 +4509,6 @@
     "total_count": 18,
     "days_seen": 1
   },
-  "動土": {
-    "last_seen": "2026-09-28",
-    "total_count": 18,
-    "days_seen": 1
-  },
   "民雄": {
     "last_seen": "2026-09-28",
     "total_count": 16,
@@ -4818,11 +4808,6 @@
     "last_seen": "2026-10-02",
     "total_count": 10,
     "days_seen": 1
-  },
-  "擴廠": {
-    "last_seen": "2026-10-18",
-    "total_count": 26,
-    "days_seen": 2
   },
   "上行": {
     "last_seen": "2026-10-02",
@@ -7294,11 +7279,6 @@
     "total_count": 14,
     "days_seen": 1
   },
-  "外資持股": {
-    "last_seen": "2026-11-22",
-    "total_count": 24,
-    "days_seen": 2
-  },
   "直言": {
     "last_seen": "2026-11-08",
     "total_count": 12,
@@ -8564,11 +8544,6 @@
     "total_count": 12,
     "days_seen": 1
   },
-  "NVDA": {
-    "last_seen": "2026-12-03",
-    "total_count": 12,
-    "days_seen": 1
-  },
   "帶動盤後": {
     "last_seen": "2026-12-03",
     "total_count": 10,
@@ -8582,16 +8557,6 @@
   "量子": {
     "last_seen": "2026-12-04",
     "total_count": 28,
-    "days_seen": 1
-  },
-  "AAstocks": {
-    "last_seen": "2026-12-04",
-    "total_count": 23,
-    "days_seen": 1
-  },
-  "聽證": {
-    "last_seen": "2026-12-04",
-    "total_count": 16,
     "days_seen": 1
   },
   "資安股逆勢": {
@@ -8635,9 +8600,9 @@
     "days_seen": 1
   },
   "系統": {
-    "last_seen": "2026-12-04",
-    "total_count": 10,
-    "days_seen": 1
+    "last_seen": "2026-12-05",
+    "total_count": 28,
+    "days_seen": 2
   },
   "擴建": {
     "last_seen": "2026-12-04",
@@ -8667,6 +8632,106 @@
   "經濟強勁": {
     "last_seen": "2026-12-04",
     "total_count": 8,
+    "days_seen": 1
+  },
+  "廠動土": {
+    "last_seen": "2026-12-05",
+    "total_count": 28,
+    "days_seen": 1
+  },
+  "匯出": {
+    "last_seen": "2026-12-05",
+    "total_count": 28,
+    "days_seen": 1
+  },
+  "台積電美國": {
+    "last_seen": "2026-12-05",
+    "total_count": 24,
+    "days_seen": 1
+  },
+  "亞利桑那": {
+    "last_seen": "2026-12-05",
+    "total_count": 22,
+    "days_seen": 1
+  },
+  "季報": {
+    "last_seen": "2026-12-05",
+    "total_count": 20,
+    "days_seen": 1
+  },
+  "盤後零股": {
+    "last_seen": "2026-12-05",
+    "total_count": 16,
+    "days_seen": 1
+  },
+  "疑雲": {
+    "last_seen": "2026-12-05",
+    "total_count": 16,
+    "days_seen": 1
+  },
+  "引爆科技股": {
+    "last_seen": "2026-12-05",
+    "total_count": 14,
+    "days_seen": 1
+  },
+  "台積電美廠": {
+    "last_seen": "2026-12-05",
+    "total_count": 14,
+    "days_seen": 1
+  },
+  "亞利桑那州": {
+    "last_seen": "2026-12-05",
+    "total_count": 14,
+    "days_seen": 1
+  },
+  "意外減少": {
+    "last_seen": "2026-12-05",
+    "total_count": 14,
+    "days_seen": 1
+  },
+  "內控": {
+    "last_seen": "2026-12-05",
+    "total_count": 14,
+    "days_seen": 1
+  },
+  "連二": {
+    "last_seen": "2026-12-05",
+    "total_count": 14,
+    "days_seen": 1
+  },
+  "通財": {
+    "last_seen": "2026-12-05",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "更多": {
+    "last_seen": "2026-12-05",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "預測": {
+    "last_seen": "2026-12-05",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "外匯存底": {
+    "last_seen": "2026-12-05",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "股波動": {
+    "last_seen": "2026-12-05",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "聽證會": {
+    "last_seen": "2026-12-05",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "衝高": {
+    "last_seen": "2026-12-05",
+    "total_count": 10,
     "days_seen": 1
   }
 }
