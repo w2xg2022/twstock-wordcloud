@@ -1118,5 +1118,29 @@
   "與產業": {
     "first_promoted": "2026-12-05",
     "total_count": 42
+  },
+  "明天": {
+    "first_promoted": "2026-12-06",
+    "total_count": 40
+  },
+  "新制": {
+    "first_promoted": "2026-12-06",
+    "total_count": 48
+  },
+  "亞利桑那": {
+    "first_promoted": "2026-12-06",
+    "total_count": 38
+  },
+  "廠動土": {
+    "first_promoted": "2026-12-06",
+    "total_count": 44
+  },
+  "季報": {
+    "first_promoted": "2026-12-06",
+    "total_count": 32
+  },
+  "比特幣": {
+    "first_promoted": "2026-12-06",
+    "total_count": 36
   }
 }
