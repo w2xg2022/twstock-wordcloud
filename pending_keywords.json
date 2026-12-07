@@ -108,8 +108,8 @@
     "total_count": 46
   },
   "券商": {
-    "first_promoted": "2026-09-26",
-    "total_count": 34
+    "first_promoted": "2026-12-07",
+    "total_count": 40
   },
   "管理": {
     "first_promoted": "2026-09-26",
@@ -168,7 +168,7 @@
     "total_count": 38
   },
   "先進製程": {
-    "first_promoted": "2026-09-29",
+    "first_promoted": "2026-12-07",
     "total_count": 36
   },
   "提振": {
@@ -376,7 +376,7 @@
     "total_count": 32
   },
   "HK": {
-    "first_promoted": "2026-10-13",
+    "first_promoted": "2026-12-07",
     "total_count": 38
   },
   "一次看": {
@@ -760,8 +760,8 @@
     "total_count": 36
   },
   "年線": {
-    "first_promoted": "2026-11-07",
-    "total_count": 40
+    "first_promoted": "2026-12-07",
+    "total_count": 54
   },
   "市值蒸發": {
     "first_promoted": "2026-11-07",
@@ -1142,5 +1142,17 @@
   "比特幣": {
     "first_promoted": "2026-12-06",
     "total_count": 36
+  },
+  "上路": {
+    "first_promoted": "2026-12-07",
+    "total_count": 36
+  },
+  "中央": {
+    "first_promoted": "2026-12-07",
+    "total_count": 35
+  },
+  "野村": {
+    "first_promoted": "2026-12-07",
+    "total_count": 30
   }
 }

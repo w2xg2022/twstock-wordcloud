@@ -794,11 +794,6 @@
     "total_count": 18,
     "days_seen": 2
   },
-  "中央": {
-    "last_seen": "2026-10-29",
-    "total_count": 19,
-    "days_seen": 2
-  },
   "這些族群": {
     "last_seen": "2026-07-12",
     "total_count": 8,
@@ -2195,11 +2190,6 @@
     "days_seen": 1
   },
   "還有": {
-    "last_seen": "2026-08-16",
-    "total_count": 8,
-    "days_seen": 1
-  },
-  "上路": {
     "last_seen": "2026-08-16",
     "total_count": 8,
     "days_seen": 1
@@ -4639,11 +4629,6 @@
     "total_count": 8,
     "days_seen": 1
   },
-  "券商": {
-    "last_seen": "2026-12-04",
-    "total_count": 28,
-    "days_seen": 2
-  },
   "鳳凰城": {
     "last_seen": "2026-11-02",
     "total_count": 24,
@@ -4848,11 +4833,6 @@
     "last_seen": "2026-10-02",
     "total_count": 8,
     "days_seen": 1
-  },
-  "先進製程": {
-    "last_seen": "2026-11-21",
-    "total_count": 28,
-    "days_seen": 2
   },
   "非農數據": {
     "last_seen": "2026-10-03",
@@ -6780,9 +6760,9 @@
     "days_seen": 1
   },
   "科技股大": {
-    "last_seen": "2026-11-01",
-    "total_count": 8,
-    "days_seen": 1
+    "last_seen": "2026-12-07",
+    "total_count": 22,
+    "days_seen": 2
   },
   "主動式": {
     "last_seen": "2026-11-01",
@@ -7560,9 +7540,9 @@
     "days_seen": 1
   },
   "千金股": {
-    "last_seen": "2026-11-16",
-    "total_count": 10,
-    "days_seen": 1
+    "last_seen": "2026-12-07",
+    "total_count": 18,
+    "days_seen": 2
   },
   "空方": {
     "last_seen": "2026-11-16",
@@ -7590,9 +7570,9 @@
     "days_seen": 1
   },
   "升逾": {
-    "last_seen": "2026-11-16",
-    "total_count": 8,
-    "days_seen": 1
+    "last_seen": "2026-12-07",
+    "total_count": 26,
+    "days_seen": 2
   },
   "大砍": {
     "last_seen": "2026-11-17",
@@ -7763,11 +7743,6 @@
     "last_seen": "2026-11-20",
     "total_count": 20,
     "days_seen": 1
-  },
-  "年線": {
-    "last_seen": "2026-11-30",
-    "total_count": 28,
-    "days_seen": 2
   },
   "狂殺": {
     "last_seen": "2026-11-20",
@@ -8005,9 +7980,9 @@
     "days_seen": 1
   },
   "過度": {
-    "last_seen": "2026-11-23",
-    "total_count": 8,
-    "days_seen": 1
+    "last_seen": "2026-12-07",
+    "total_count": 16,
+    "days_seen": 2
   },
   "下午": {
     "last_seen": "2026-11-23",
@@ -8148,11 +8123,6 @@
     "last_seen": "2026-11-26",
     "total_count": 14,
     "days_seen": 1
-  },
-  "HK": {
-    "last_seen": "2026-11-27",
-    "total_count": 28,
-    "days_seen": 2
   },
   "AAStock": {
     "last_seen": "2026-11-26",
@@ -8472,11 +8442,6 @@
   "電源": {
     "last_seen": "2026-12-03",
     "total_count": 22,
-    "days_seen": 1
-  },
-  "野村": {
-    "last_seen": "2026-12-03",
-    "total_count": 18,
     "days_seen": 1
   },
   "生醫產業": {
@@ -8801,6 +8766,101 @@
   },
   "張忠謀": {
     "last_seen": "2026-12-06",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "新制": {
+    "last_seen": "2026-12-07",
+    "total_count": 28,
+    "days_seen": 1
+  },
+  "密碼": {
+    "last_seen": "2026-12-07",
+    "total_count": 22,
+    "days_seen": 1
+  },
+  "高開": {
+    "last_seen": "2026-12-07",
+    "total_count": 20,
+    "days_seen": 1
+  },
+  "新制上路": {
+    "last_seen": "2026-12-07",
+    "total_count": 18,
+    "days_seen": 1
+  },
+  "MINIMAX": {
+    "last_seen": "2026-12-07",
+    "total_count": 18,
+    "days_seen": 1
+  },
+  "台股重挫": {
+    "last_seen": "2026-12-07",
+    "total_count": 16,
+    "days_seen": 1
+  },
+  "AAstocks": {
+    "last_seen": "2026-12-07",
+    "total_count": 15,
+    "days_seen": 1
+  },
+  "後量子密碼": {
+    "last_seen": "2026-12-07",
+    "total_count": 14,
+    "days_seen": 1
+  },
+  "輝達風": {
+    "last_seen": "2026-12-07",
+    "total_count": 14,
+    "days_seen": 1
+  },
+  "再升": {
+    "last_seen": "2026-12-07",
+    "total_count": 14,
+    "days_seen": 1
+  },
+  "電子盤": {
+    "last_seen": "2026-12-07",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "觀點": {
+    "last_seen": "2026-12-07",
+    "total_count": 11,
+    "days_seen": 1
+  },
+  "下單": {
+    "last_seen": "2026-12-07",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "買賣": {
+    "last_seen": "2026-12-07",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "重要財經": {
+    "last_seen": "2026-12-07",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "股逆勢上": {
+    "last_seen": "2026-12-07",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "比特幣": {
+    "last_seen": "2026-12-07",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "密碼學": {
+    "last_seen": "2026-12-07",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "國泰金": {
+    "last_seen": "2026-12-07",
     "total_count": 8,
     "days_seen": 1
   }
