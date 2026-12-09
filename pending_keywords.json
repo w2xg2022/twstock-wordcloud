@@ -132,8 +132,8 @@
     "total_count": 36
   },
   "報價": {
-    "first_promoted": "2026-10-21",
-    "total_count": 75
+    "first_promoted": "2026-12-09",
+    "total_count": 39
   },
   "新加坡": {
     "first_promoted": "2026-09-28",
@@ -1166,5 +1166,9 @@
   "FOMC": {
     "first_promoted": "2026-12-08",
     "total_count": 38
+  },
+  "週三": {
+    "first_promoted": "2026-12-09",
+    "total_count": 36
   }
 }
