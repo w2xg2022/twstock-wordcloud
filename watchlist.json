@@ -650,9 +650,9 @@
     "days_seen": 1
   },
   "股拋售": {
-    "last_seen": "2026-07-08",
-    "total_count": 14,
-    "days_seen": 1
+    "last_seen": "2026-12-11",
+    "total_count": 22,
+    "days_seen": 2
   },
   "美伊停火": {
     "last_seen": "2026-07-09",
@@ -1520,9 +1520,9 @@
     "days_seen": 1
   },
   "供電": {
-    "last_seen": "2026-08-02",
-    "total_count": 18,
-    "days_seen": 1
+    "last_seen": "2026-12-11",
+    "total_count": 28,
+    "days_seen": 2
   },
   "楠梓": {
     "last_seen": "2026-08-02",
@@ -3125,9 +3125,9 @@
     "days_seen": 1
   },
   "評論": {
-    "last_seen": "2026-09-06",
-    "total_count": 9,
-    "days_seen": 1
+    "last_seen": "2026-12-11",
+    "total_count": 18,
+    "days_seen": 2
   },
   "股週一": {
     "last_seen": "2026-09-06",
@@ -4675,9 +4675,9 @@
     "days_seen": 1
   },
   "封測": {
-    "last_seen": "2026-11-01",
-    "total_count": 16,
-    "days_seen": 2
+    "last_seen": "2026-12-11",
+    "total_count": 26,
+    "days_seen": 3
   },
   "開募": {
     "last_seen": "2026-09-30",
@@ -6119,11 +6119,6 @@
     "total_count": 10,
     "days_seen": 1
   },
-  "年內": {
-    "last_seen": "2026-11-16",
-    "total_count": 18,
-    "days_seen": 2
-  },
   "合併": {
     "last_seen": "2026-10-22",
     "total_count": 24,
@@ -6395,9 +6390,9 @@
     "days_seen": 1
   },
   "雙重": {
-    "last_seen": "2026-10-26",
-    "total_count": 8,
-    "days_seen": 1
+    "last_seen": "2026-12-11",
+    "total_count": 16,
+    "days_seen": 2
   },
   "外資大": {
     "last_seen": "2026-10-27",
@@ -8095,9 +8090,9 @@
     "days_seen": 1
   },
   "升幅": {
-    "last_seen": "2026-11-26",
-    "total_count": 14,
-    "days_seen": 1
+    "last_seen": "2026-12-11",
+    "total_count": 26,
+    "days_seen": 2
   },
   "AAStock": {
     "last_seen": "2026-11-26",
@@ -8519,11 +8514,6 @@
     "total_count": 10,
     "days_seen": 1
   },
-  "系統": {
-    "last_seen": "2026-12-05",
-    "total_count": 28,
-    "days_seen": 2
-  },
   "擴建": {
     "last_seen": "2026-12-04",
     "total_count": 10,
@@ -8824,11 +8814,6 @@
     "total_count": 8,
     "days_seen": 1
   },
-  "NVDA": {
-    "last_seen": "2026-12-08",
-    "total_count": 18,
-    "days_seen": 1
-  },
   "Quote": {
     "last_seen": "2026-12-09",
     "total_count": 28,
@@ -8889,11 +8874,6 @@
     "total_count": 8,
     "days_seen": 1
   },
-  "量子": {
-    "last_seen": "2026-12-09",
-    "total_count": 22,
-    "days_seen": 1
-  },
   "靜待": {
     "last_seen": "2026-12-09",
     "total_count": 18,
@@ -8946,6 +8926,106 @@
   },
   "量子科技": {
     "last_seen": "2026-12-09",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "警報": {
+    "last_seen": "2026-12-11",
+    "total_count": 16,
+    "days_seen": 1
+  },
+  "時間": {
+    "last_seen": "2026-12-11",
+    "total_count": 16,
+    "days_seen": 1
+  },
+  "單一": {
+    "last_seen": "2026-12-11",
+    "total_count": 16,
+    "days_seen": 1
+  },
+  "築底": {
+    "last_seen": "2026-12-11",
+    "total_count": 14,
+    "days_seen": 1
+  },
+  "香港": {
+    "last_seen": "2026-12-11",
+    "total_count": 13,
+    "days_seen": 1
+  },
+  "赴國會": {
+    "last_seen": "2026-12-11",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "秒填息": {
+    "last_seen": "2026-12-11",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "不夠": {
+    "last_seen": "2026-12-11",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "隱憂": {
+    "last_seen": "2026-12-11",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "牽動": {
+    "last_seen": "2026-12-11",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "航太": {
+    "last_seen": "2026-12-11",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "導入": {
+    "last_seen": "2026-12-11",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "Nscale": {
+    "last_seen": "2026-12-11",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "Muse": {
+    "last_seen": "2026-12-11",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "美股四大指數": {
+    "last_seen": "2026-12-11",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "半導體需求": {
+    "last_seen": "2026-12-11",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "引發美股": {
+    "last_seen": "2026-12-11",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "明年產能": {
+    "last_seen": "2026-12-11",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "一枝獨秀": {
+    "last_seen": "2026-12-11",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "國家隊": {
+    "last_seen": "2026-12-11",
     "total_count": 8,
     "days_seen": 1
   }

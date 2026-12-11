@@ -684,8 +684,8 @@
     "total_count": 62
   },
   "系統": {
-    "first_promoted": "2026-11-28",
-    "total_count": 34
+    "first_promoted": "2026-12-11",
+    "total_count": 40
   },
   "通信": {
     "first_promoted": "2026-11-02",
@@ -752,7 +752,7 @@
     "total_count": 32
   },
   "NVDA": {
-    "first_promoted": "2026-12-05",
+    "first_promoted": "2026-12-11",
     "total_count": 32
   },
   "日韓股": {
@@ -1088,8 +1088,8 @@
     "total_count": 40
   },
   "量子": {
-    "first_promoted": "2026-12-08",
-    "total_count": 46
+    "first_promoted": "2026-12-11",
+    "total_count": 34
   },
   "MINIMAX": {
     "first_promoted": "2026-12-04",
@@ -1170,5 +1170,9 @@
   "週三": {
     "first_promoted": "2026-12-09",
     "total_count": 36
+  },
+  "年內": {
+    "first_promoted": "2026-12-11",
+    "total_count": 30
   }
 }
