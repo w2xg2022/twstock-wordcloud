@@ -1925,9 +1925,9 @@
     "days_seen": 1
   },
   "價急": {
-    "last_seen": "2026-08-11",
-    "total_count": 14,
-    "days_seen": 1
+    "last_seen": "2026-12-12",
+    "total_count": 26,
+    "days_seen": 2
   },
   "報酬": {
     "last_seen": "2026-09-13",
@@ -4730,9 +4730,9 @@
     "days_seen": 1
   },
   "只是": {
-    "last_seen": "2026-10-25",
-    "total_count": 16,
-    "days_seen": 2
+    "last_seen": "2026-12-12",
+    "total_count": 28,
+    "days_seen": 3
   },
   "買氣": {
     "last_seen": "2026-11-26",
@@ -6920,9 +6920,9 @@
     "days_seen": 1
   },
   "外資提款": {
-    "last_seen": "2026-11-03",
-    "total_count": 10,
-    "days_seen": 1
+    "last_seen": "2026-12-12",
+    "total_count": 24,
+    "days_seen": 2
   },
   "盤重挫": {
     "last_seen": "2026-11-03",
@@ -7183,11 +7183,6 @@
     "last_seen": "2026-11-07",
     "total_count": 10,
     "days_seen": 1
-  },
-  "買入": {
-    "last_seen": "2026-11-27",
-    "total_count": 20,
-    "days_seen": 2
   },
   "台積電進軍": {
     "last_seen": "2026-11-07",
@@ -7840,9 +7835,9 @@
     "days_seen": 1
   },
   "黑色星期五": {
-    "last_seen": "2026-11-22",
-    "total_count": 14,
-    "days_seen": 1
+    "last_seen": "2026-12-12",
+    "total_count": 28,
+    "days_seen": 2
   },
   "股血洗": {
     "last_seen": "2026-11-22",
@@ -8019,11 +8014,6 @@
     "total_count": 8,
     "days_seen": 1
   },
-  "德州": {
-    "last_seen": "2026-11-25",
-    "total_count": 22,
-    "days_seen": 1
-  },
   "風暴": {
     "last_seen": "2026-11-25",
     "total_count": 20,
@@ -8185,9 +8175,9 @@
     "days_seen": 1
   },
   "SZ": {
-    "last_seen": "2026-11-27",
-    "total_count": 10,
-    "days_seen": 1
+    "last_seen": "2026-12-12",
+    "total_count": 28,
+    "days_seen": 2
   },
   "將出席台積電": {
     "last_seen": "2026-11-27",
@@ -8744,11 +8734,6 @@
     "total_count": 18,
     "days_seen": 1
   },
-  "MINIMAX": {
-    "last_seen": "2026-12-07",
-    "total_count": 18,
-    "days_seen": 1
-  },
   "台股重挫": {
     "last_seen": "2026-12-07",
     "total_count": 16,
@@ -8814,21 +8799,6 @@
     "total_count": 8,
     "days_seen": 1
   },
-  "Quote": {
-    "last_seen": "2026-12-09",
-    "total_count": 28,
-    "days_seen": 2
-  },
-  "Golbal": {
-    "last_seen": "2026-12-09",
-    "total_count": 28,
-    "days_seen": 2
-  },
-  "Content": {
-    "last_seen": "2026-12-09",
-    "total_count": 28,
-    "days_seen": 2
-  },
   "交所": {
     "last_seen": "2026-12-08",
     "total_count": 10,
@@ -8875,11 +8845,6 @@
     "days_seen": 1
   },
   "靜待": {
-    "last_seen": "2026-12-09",
-    "total_count": 18,
-    "days_seen": 1
-  },
-  "AAstocks": {
     "last_seen": "2026-12-09",
     "total_count": 18,
     "days_seen": 1
@@ -9027,6 +8992,96 @@
   "國家隊": {
     "last_seen": "2026-12-11",
     "total_count": 8,
+    "days_seen": 1
+  },
+  "面談": {
+    "last_seen": "2026-12-12",
+    "total_count": 22,
+    "days_seen": 1
+  },
+  "油價重挫": {
+    "last_seen": "2026-12-12",
+    "total_count": 20,
+    "days_seen": 1
+  },
+  "成交金額": {
+    "last_seen": "2026-12-12",
+    "total_count": 20,
+    "days_seen": 1
+  },
+  "量子": {
+    "last_seen": "2026-12-12",
+    "total_count": 20,
+    "days_seen": 1
+  },
+  "股異動丨": {
+    "last_seen": "2026-12-12",
+    "total_count": 16,
+    "days_seen": 1
+  },
+  "上漲": {
+    "last_seen": "2026-12-12",
+    "total_count": 16,
+    "days_seen": 1
+  },
+  "溢價": {
+    "last_seen": "2026-12-12",
+    "total_count": 16,
+    "days_seen": 1
+  },
+  "航空股": {
+    "last_seen": "2026-12-12",
+    "total_count": 14,
+    "days_seen": 1
+  },
+  "急挫": {
+    "last_seen": "2026-12-12",
+    "total_count": 14,
+    "days_seen": 1
+  },
+  "動向": {
+    "last_seen": "2026-12-12",
+    "total_count": 14,
+    "days_seen": 1
+  },
+  "淨買入港股": {
+    "last_seen": "2026-12-12",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "半導體產": {
+    "last_seen": "2026-12-12",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "富邦": {
+    "last_seen": "2026-12-12",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "實施": {
+    "last_seen": "2026-12-12",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "建置": {
+    "last_seen": "2026-12-12",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "駭客": {
+    "last_seen": "2026-12-12",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "加倉": {
+    "last_seen": "2026-12-12",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "NVDA": {
+    "last_seen": "2026-12-12",
+    "total_count": 12,
     "days_seen": 1
   }
 }
