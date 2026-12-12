@@ -3124,11 +3124,6 @@
     "total_count": 10,
     "days_seen": 1
   },
-  "評論": {
-    "last_seen": "2026-12-11",
-    "total_count": 18,
-    "days_seen": 2
-  },
   "股週一": {
     "last_seen": "2026-09-06",
     "total_count": 8,
@@ -7180,9 +7175,9 @@
     "days_seen": 1
   },
   "現金": {
-    "last_seen": "2026-11-07",
-    "total_count": 10,
-    "days_seen": 1
+    "last_seen": "2026-12-12",
+    "total_count": 24,
+    "days_seen": 2
   },
   "台積電進軍": {
     "last_seen": "2026-11-07",
@@ -9080,6 +9075,66 @@
     "days_seen": 1
   },
   "NVDA": {
+    "last_seen": "2026-12-12",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "AAstocks": {
+    "last_seen": "2026-12-12",
+    "total_count": 27,
+    "days_seen": 1
+  },
+  "買入": {
+    "last_seen": "2026-12-12",
+    "total_count": 24,
+    "days_seen": 1
+  },
+  "MINIMAX": {
+    "last_seen": "2026-12-12",
+    "total_count": 22,
+    "days_seen": 1
+  },
+  "Quote": {
+    "last_seen": "2026-12-12",
+    "total_count": 18,
+    "days_seen": 1
+  },
+  "Golbal": {
+    "last_seen": "2026-12-12",
+    "total_count": 18,
+    "days_seen": 1
+  },
+  "Content": {
+    "last_seen": "2026-12-12",
+    "total_count": 18,
+    "days_seen": 1
+  },
+  "蒸發": {
+    "last_seen": "2026-12-12",
+    "total_count": 16,
+    "days_seen": 1
+  },
+  "德州": {
+    "last_seen": "2026-12-12",
+    "total_count": 16,
+    "days_seen": 1
+  },
+  "量子與半導體": {
+    "last_seen": "2026-12-12",
+    "total_count": 14,
+    "days_seen": 1
+  },
+  "油價大跌": {
+    "last_seen": "2026-12-12",
+    "total_count": 14,
+    "days_seen": 1
+  },
+  "招募": {
+    "last_seen": "2026-12-12",
+    "total_count": 14,
+    "days_seen": 1
+  },
+  "執行長": {
     "last_seen": "2026-12-12",
     "total_count": 12,
     "days_seen": 1
