@@ -7634,11 +7634,6 @@
     "total_count": 8,
     "days_seen": 1
   },
-  "本益比": {
-    "last_seen": "2026-12-09",
-    "total_count": 22,
-    "days_seen": 2
-  },
   "漲跌互": {
     "last_seen": "2026-11-18",
     "total_count": 8,
@@ -9137,6 +9132,21 @@
   "執行長": {
     "last_seen": "2026-12-12",
     "total_count": 12,
+    "days_seen": 1
+  },
+  "外資持股": {
+    "last_seen": "2026-12-13",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "低點": {
+    "last_seen": "2026-12-13",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "領先": {
+    "last_seen": "2026-12-13",
+    "total_count": 8,
     "days_seen": 1
   }
 }
