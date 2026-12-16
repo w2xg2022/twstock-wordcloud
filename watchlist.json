@@ -280,9 +280,9 @@
     "days_seen": 1
   },
   "跌逾千點": {
-    "last_seen": "2026-06-24",
-    "total_count": 12,
-    "days_seen": 1
+    "last_seen": "2026-12-16",
+    "total_count": 28,
+    "days_seen": 2
   },
   "概念股逆勢": {
     "last_seen": "2026-06-24",
@@ -1753,11 +1753,6 @@
     "last_seen": "2026-08-07",
     "total_count": 14,
     "days_seen": 1
-  },
-  "勞動": {
-    "last_seen": "2026-10-21",
-    "total_count": 24,
-    "days_seen": 2
   },
   "對多晶矽": {
     "last_seen": "2026-08-08",
@@ -5009,11 +5004,6 @@
     "total_count": 10,
     "days_seen": 1
   },
-  "證實": {
-    "last_seen": "2026-10-17",
-    "total_count": 22,
-    "days_seen": 2
-  },
   "不能": {
     "last_seen": "2026-11-22",
     "total_count": 18,
@@ -6193,11 +6183,6 @@
     "last_seen": "2026-10-24",
     "total_count": 12,
     "days_seen": 1
-  },
-  "SUN": {
-    "last_seen": "2026-12-15",
-    "total_count": 24,
-    "days_seen": 2
   },
   "科技巨頭財報": {
     "last_seen": "2026-10-24",
@@ -8399,15 +8384,10 @@
     "total_count": 12,
     "days_seen": 1
   },
-  "走向": {
-    "last_seen": "2026-12-03",
-    "total_count": 12,
-    "days_seen": 1
-  },
   "完成": {
-    "last_seen": "2026-12-03",
-    "total_count": 12,
-    "days_seen": 1
+    "last_seen": "2026-12-16",
+    "total_count": 28,
+    "days_seen": 2
   },
   "CRM": {
     "last_seen": "2026-12-03",
@@ -8969,11 +8949,6 @@
     "total_count": 20,
     "days_seen": 1
   },
-  "股異動丨": {
-    "last_seen": "2026-12-12",
-    "total_count": 16,
-    "days_seen": 1
-  },
   "溢價": {
     "last_seen": "2026-12-12",
     "total_count": 16,
@@ -9045,11 +9020,6 @@
     "days_seen": 1
   },
   "蒸發": {
-    "last_seen": "2026-12-12",
-    "total_count": 16,
-    "days_seen": 1
-  },
-  "德州": {
     "last_seen": "2026-12-12",
     "total_count": 16,
     "days_seen": 1
@@ -9139,11 +9109,6 @@
     "total_count": 14,
     "days_seen": 1
   },
-  "五大": {
-    "last_seen": "2026-12-15",
-    "total_count": 14,
-    "days_seen": 1
-  },
   "上線": {
     "last_seen": "2026-12-15",
     "total_count": 14,
@@ -9152,6 +9117,106 @@
   "機器人概念股": {
     "last_seen": "2026-12-15",
     "total_count": 12,
+    "days_seen": 1
+  },
+  "今年漲幅": {
+    "last_seen": "2026-12-16",
+    "total_count": 28,
+    "days_seen": 1
+  },
+  "習近平": {
+    "last_seen": "2026-12-16",
+    "total_count": 28,
+    "days_seen": 1
+  },
+  "吐光": {
+    "last_seen": "2026-12-16",
+    "total_count": 28,
+    "days_seen": 1
+  },
+  "G20": {
+    "last_seen": "2026-12-16",
+    "total_count": 28,
+    "days_seen": 1
+  },
+  "人壽": {
+    "last_seen": "2026-12-16",
+    "total_count": 22,
+    "days_seen": 1
+  },
+  "Quote": {
+    "last_seen": "2026-12-16",
+    "total_count": 22,
+    "days_seen": 1
+  },
+  "Golbal": {
+    "last_seen": "2026-12-16",
+    "total_count": 22,
+    "days_seen": 1
+  },
+  "Content": {
+    "last_seen": "2026-12-16",
+    "total_count": 22,
+    "days_seen": 1
+  },
+  "選定": {
+    "last_seen": "2026-12-16",
+    "total_count": 20,
+    "days_seen": 1
+  },
+  "布拉索斯郡": {
+    "last_seen": "2026-12-16",
+    "total_count": 18,
+    "days_seen": 1
+  },
+  "走弱": {
+    "last_seen": "2026-12-16",
+    "total_count": 18,
+    "days_seen": 1
+  },
+  "落腳": {
+    "last_seen": "2026-12-16",
+    "total_count": 18,
+    "days_seen": 1
+  },
+  "拍板": {
+    "last_seen": "2026-12-16",
+    "total_count": 18,
+    "days_seen": 1
+  },
+  "指標股": {
+    "last_seen": "2026-12-16",
+    "total_count": 16,
+    "days_seen": 1
+  },
+  "破底": {
+    "last_seen": "2026-12-16",
+    "total_count": 16,
+    "days_seen": 1
+  },
+  "害美": {
+    "last_seen": "2026-12-16",
+    "total_count": 16,
+    "days_seen": 1
+  },
+  "設廠": {
+    "last_seen": "2026-12-16",
+    "total_count": 16,
+    "days_seen": 1
+  },
+  "系統": {
+    "last_seen": "2026-12-16",
+    "total_count": 16,
+    "days_seen": 1
+  },
+  "確定": {
+    "last_seen": "2026-12-16",
+    "total_count": 14,
+    "days_seen": 1
+  },
+  "HK": {
+    "last_seen": "2026-12-16",
+    "total_count": 14,
     "days_seen": 1
   }
 }
