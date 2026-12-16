@@ -7034,11 +7034,6 @@
     "total_count": 8,
     "days_seen": 1
   },
-  "再度": {
-    "last_seen": "2026-11-06",
-    "total_count": 16,
-    "days_seen": 2
-  },
   "專用": {
     "last_seen": "2026-11-05",
     "total_count": 8,
@@ -7623,11 +7618,6 @@
     "last_seen": "2026-11-19",
     "total_count": 16,
     "days_seen": 1
-  },
-  "大摩": {
-    "last_seen": "2026-12-09",
-    "total_count": 26,
-    "days_seen": 2
   },
   "元保衛戰": {
     "last_seen": "2026-11-19",
@@ -9217,6 +9207,36 @@
   "HK": {
     "last_seen": "2026-12-16",
     "total_count": 14,
+    "days_seen": 1
+  },
+  "走向": {
+    "last_seen": "2026-12-16",
+    "total_count": 22,
+    "days_seen": 1
+  },
+  "SUN": {
+    "last_seen": "2026-12-16",
+    "total_count": 22,
+    "days_seen": 1
+  },
+  "與習近平": {
+    "last_seen": "2026-12-16",
+    "total_count": 18,
+    "days_seen": 1
+  },
+  "先進製程": {
+    "last_seen": "2026-12-16",
+    "total_count": 16,
+    "days_seen": 1
+  },
+  "來新低": {
+    "last_seen": "2026-12-16",
+    "total_count": 16,
+    "days_seen": 1
+  },
+  "探底": {
+    "last_seen": "2026-12-16",
+    "total_count": 16,
     "days_seen": 1
   }
 }

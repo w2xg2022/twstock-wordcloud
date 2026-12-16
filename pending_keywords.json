@@ -161,7 +161,7 @@
   },
   "德州": {
     "first_promoted": "2026-12-16",
-    "total_count": 126
+    "total_count": 134
   },
   "工業": {
     "first_promoted": "2026-10-28",
@@ -648,7 +648,7 @@
     "total_count": 40
   },
   "再度": {
-    "first_promoted": "2026-10-29",
+    "first_promoted": "2026-12-16",
     "total_count": 34
   },
   "國內": {
@@ -692,8 +692,8 @@
     "total_count": 34
   },
   "大摩": {
-    "first_promoted": "2026-11-03",
-    "total_count": 40
+    "first_promoted": "2026-12-16",
+    "total_count": 42
   },
   "急拉": {
     "first_promoted": "2026-11-04",
@@ -977,7 +977,7 @@
   },
   "五大": {
     "first_promoted": "2026-12-16",
-    "total_count": 40
+    "total_count": 38
   },
   "股大跌": {
     "first_promoted": "2026-11-27",
@@ -1021,7 +1021,7 @@
   },
   "AAstocks": {
     "first_promoted": "2026-12-16",
-    "total_count": 41
+    "total_count": 61
   },
   "韓股市": {
     "first_promoted": "2026-11-30",
