@@ -44,8 +44,8 @@
     "total_count": 36
   },
   "Newtalk": {
-    "first_promoted": "2026-09-22",
-    "total_count": 30
+    "first_promoted": "2026-12-17",
+    "total_count": 31
   },
   "產業發展": {
     "first_promoted": "2026-09-22",
@@ -160,8 +160,8 @@
     "total_count": 34
   },
   "德州": {
-    "first_promoted": "2026-12-16",
-    "total_count": 134
+    "first_promoted": "2026-12-17",
+    "total_count": 50
   },
   "工業": {
     "first_promoted": "2026-10-28",
@@ -1076,8 +1076,8 @@
     "total_count": 34
   },
   "族群強勢": {
-    "first_promoted": "2026-12-03",
-    "total_count": 30
+    "first_promoted": "2026-12-17",
+    "total_count": 36
   },
   "台光電": {
     "first_promoted": "2026-12-03",
@@ -1180,16 +1180,16 @@
     "total_count": 40
   },
   "Quote": {
-    "first_promoted": "2026-12-15",
-    "total_count": 56
+    "first_promoted": "2026-12-17",
+    "total_count": 44
   },
   "Golbal": {
-    "first_promoted": "2026-12-15",
-    "total_count": 56
+    "first_promoted": "2026-12-17",
+    "total_count": 44
   },
   "Content": {
-    "first_promoted": "2026-12-15",
-    "total_count": 56
+    "first_promoted": "2026-12-17",
+    "total_count": 44
   },
   "評論": {
     "first_promoted": "2026-12-12",
@@ -1234,5 +1234,25 @@
   "勞動": {
     "first_promoted": "2026-12-16",
     "total_count": 37
+  },
+  "股領軍": {
+    "first_promoted": "2026-12-17",
+    "total_count": 46
+  },
+  "買氣": {
+    "first_promoted": "2026-12-17",
+    "total_count": 36
+  },
+  "溢價": {
+    "first_promoted": "2026-12-17",
+    "total_count": 30
+  },
+  "Financial": {
+    "first_promoted": "2026-12-17",
+    "total_count": 35
+  },
+  "財經皓角": {
+    "first_promoted": "2026-12-17",
+    "total_count": 32
   }
 }
