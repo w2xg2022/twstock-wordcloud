@@ -1050,9 +1050,9 @@
     "days_seen": 1
   },
   "增持": {
-    "last_seen": "2026-07-20",
-    "total_count": 14,
-    "days_seen": 1
+    "last_seen": "2026-12-18",
+    "total_count": 26,
+    "days_seen": 2
   },
   "千萬": {
     "last_seen": "2026-07-20",
@@ -1226,11 +1226,6 @@
   },
   "微軟": {
     "last_seen": "2026-11-13",
-    "total_count": 20,
-    "days_seen": 2
-  },
-  "調查": {
-    "last_seen": "2026-12-06",
     "total_count": 20,
     "days_seen": 2
   },
@@ -1617,11 +1612,6 @@
   "震災": {
     "last_seen": "2026-08-04",
     "total_count": 18,
-    "days_seen": 1
-  },
-  "齊揚": {
-    "last_seen": "2026-08-04",
-    "total_count": 16,
     "days_seen": 1
   },
   "盤大漲": {
@@ -4299,11 +4289,6 @@
     "total_count": 12,
     "days_seen": 1
   },
-  "MU": {
-    "last_seen": "2026-09-26",
-    "total_count": 12,
-    "days_seen": 1
-  },
   "不見": {
     "last_seen": "2026-09-26",
     "total_count": 10,
@@ -4959,11 +4944,6 @@
     "total_count": 16,
     "days_seen": 1
   },
-  "科技股領漲": {
-    "last_seen": "2026-10-06",
-    "total_count": 14,
-    "days_seen": 1
-  },
   "股漲勢": {
     "last_seen": "2026-10-06",
     "total_count": 14,
@@ -5105,9 +5085,9 @@
     "days_seen": 2
   },
   "首選": {
-    "last_seen": "2026-10-08",
-    "total_count": 12,
-    "days_seen": 1
+    "last_seen": "2026-12-18",
+    "total_count": 24,
+    "days_seen": 2
   },
   "殖利率攀升": {
     "last_seen": "2026-10-08",
@@ -8010,9 +7990,9 @@
     "days_seen": 1
   },
   "科技產業": {
-    "last_seen": "2026-11-26",
-    "total_count": 13,
-    "days_seen": 1
+    "last_seen": "2026-12-18",
+    "total_count": 25,
+    "days_seen": 2
   },
   "美國經濟數據": {
     "last_seen": "2026-12-02",
@@ -8247,11 +8227,6 @@
   "比亞迪": {
     "last_seen": "2026-12-02",
     "total_count": 22,
-    "days_seen": 1
-  },
-  "漲逾千點": {
-    "last_seen": "2026-12-02",
-    "total_count": 20,
     "days_seen": 1
   },
   "重磅": {
@@ -8660,9 +8635,9 @@
     "days_seen": 1
   },
   "電子盤": {
-    "last_seen": "2026-12-07",
-    "total_count": 12,
-    "days_seen": 1
+    "last_seen": "2026-12-18",
+    "total_count": 28,
+    "days_seen": 2
   },
   "觀點": {
     "last_seen": "2026-12-07",
@@ -9044,11 +9019,6 @@
     "total_count": 16,
     "days_seen": 1
   },
-  "UAnalyze": {
-    "last_seen": "2026-12-17",
-    "total_count": 25,
-    "days_seen": 2
-  },
   "點名台積電": {
     "last_seen": "2026-12-15",
     "total_count": 14,
@@ -9109,11 +9079,6 @@
     "total_count": 18,
     "days_seen": 1
   },
-  "走弱": {
-    "last_seen": "2026-12-16",
-    "total_count": 18,
-    "days_seen": 1
-  },
   "落腳": {
     "last_seen": "2026-12-16",
     "total_count": 18,
@@ -9155,9 +9120,9 @@
     "days_seen": 1
   },
   "HK": {
-    "last_seen": "2026-12-16",
-    "total_count": 14,
-    "days_seen": 1
+    "last_seen": "2026-12-18",
+    "total_count": 26,
+    "days_seen": 2
   },
   "走向": {
     "last_seen": "2026-12-16",
@@ -9187,11 +9152,6 @@
   "探底": {
     "last_seen": "2026-12-16",
     "total_count": 16,
-    "days_seen": 1
-  },
-  "AAstocks": {
-    "last_seen": "2026-12-17",
-    "total_count": 29,
     "days_seen": 1
   },
   "週三": {
@@ -9247,6 +9207,76 @@
   "網絡安全": {
     "last_seen": "2026-12-17",
     "total_count": 8,
+    "days_seen": 1
+  },
+  "海南": {
+    "last_seen": "2026-12-18",
+    "total_count": 28,
+    "days_seen": 1
+  },
+  "股領漲": {
+    "last_seen": "2026-12-18",
+    "total_count": 24,
+    "days_seen": 1
+  },
+  "營建": {
+    "last_seen": "2026-12-18",
+    "total_count": 22,
+    "days_seen": 1
+  },
+  "股領軍": {
+    "last_seen": "2026-12-18",
+    "total_count": 20,
+    "days_seen": 1
+  },
+  "Financial": {
+    "last_seen": "2026-12-18",
+    "total_count": 18,
+    "days_seen": 1
+  },
+  "股全線": {
+    "last_seen": "2026-12-18",
+    "total_count": 16,
+    "days_seen": 1
+  },
+  "子公司": {
+    "last_seen": "2026-12-18",
+    "total_count": 14,
+    "days_seen": 1
+  },
+  "內銀": {
+    "last_seen": "2026-12-18",
+    "total_count": 14,
+    "days_seen": 1
+  },
+  "海南自貿港": {
+    "last_seen": "2026-12-18",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "開高走低": {
+    "last_seen": "2026-12-18",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "成交額": {
+    "last_seen": "2026-12-18",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "大漲逾": {
+    "last_seen": "2026-12-18",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "收斂": {
+    "last_seen": "2026-12-18",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "https": {
+    "last_seen": "2026-12-18",
+    "total_count": 11,
     "days_seen": 1
   }
 }
