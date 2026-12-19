@@ -560,9 +560,9 @@
     "days_seen": 1
   },
   "檢測": {
-    "last_seen": "2026-07-04",
-    "total_count": 10,
-    "days_seen": 1
+    "last_seen": "2026-12-19",
+    "total_count": 18,
+    "days_seen": 2
   },
   "南投": {
     "last_seen": "2026-07-04",
@@ -3500,9 +3500,9 @@
     "days_seen": 1
   },
   "公開": {
-    "last_seen": "2026-09-30",
-    "total_count": 18,
-    "days_seen": 2
+    "last_seen": "2026-12-19",
+    "total_count": 26,
+    "days_seen": 3
   },
   "程傳": {
     "last_seen": "2026-09-13",
@@ -4370,9 +4370,9 @@
     "days_seen": 2
   },
   "個人": {
-    "last_seen": "2026-09-27",
-    "total_count": 12,
-    "days_seen": 1
+    "last_seen": "2026-12-19",
+    "total_count": 28,
+    "days_seen": 2
   },
   "Mini-Loop": {
     "last_seen": "2026-09-27",
@@ -5530,9 +5530,9 @@
     "days_seen": 1
   },
   "金控": {
-    "last_seen": "2026-10-14",
-    "total_count": 12,
-    "days_seen": 1
+    "last_seen": "2026-12-19",
+    "total_count": 24,
+    "days_seen": 2
   },
   "超王": {
     "last_seen": "2026-10-14",
@@ -5955,9 +5955,9 @@
     "days_seen": 1
   },
   "搶攻": {
-    "last_seen": "2026-10-20",
-    "total_count": 10,
-    "days_seen": 1
+    "last_seen": "2026-12-19",
+    "total_count": 18,
+    "days_seen": 2
   },
   "泰國": {
     "last_seen": "2026-10-20",
@@ -6240,9 +6240,9 @@
     "days_seen": 1
   },
   "便宜": {
-    "last_seen": "2026-10-26",
-    "total_count": 10,
-    "days_seen": 1
+    "last_seen": "2026-12-19",
+    "total_count": 18,
+    "days_seen": 2
   },
   "跟進": {
     "last_seen": "2026-10-26",
@@ -6749,11 +6749,6 @@
     "total_count": 14,
     "days_seen": 1
   },
-  "連三": {
-    "last_seen": "2026-11-02",
-    "total_count": 10,
-    "days_seen": 1
-  },
   "助力": {
     "last_seen": "2026-11-02",
     "total_count": 10,
@@ -6800,9 +6795,9 @@
     "days_seen": 1
   },
   "現在": {
-    "last_seen": "2026-11-02",
-    "total_count": 8,
-    "days_seen": 1
+    "last_seen": "2026-12-19",
+    "total_count": 18,
+    "days_seen": 2
   },
   "變數": {
     "last_seen": "2026-11-02",
@@ -7514,11 +7509,6 @@
     "total_count": 16,
     "days_seen": 1
   },
-  "前景": {
-    "last_seen": "2026-11-18",
-    "total_count": 16,
-    "days_seen": 1
-  },
   "財報前夕": {
     "last_seen": "2026-11-18",
     "total_count": 12,
@@ -7800,9 +7790,9 @@
     "days_seen": 1
   },
   "TVBS": {
-    "last_seen": "2026-11-22",
-    "total_count": 8,
-    "days_seen": 1
+    "last_seen": "2026-12-19",
+    "total_count": 16,
+    "days_seen": 2
   },
   "救市": {
     "last_seen": "2026-11-23",
@@ -8165,9 +8155,9 @@
     "days_seen": 1
   },
   "單週": {
-    "last_seen": "2026-11-28",
-    "total_count": 12,
-    "days_seen": 1
+    "last_seen": "2026-12-19",
+    "total_count": 20,
+    "days_seen": 2
   },
   "感恩節後": {
     "last_seen": "2026-11-28",
@@ -8602,11 +8592,6 @@
   "密碼": {
     "last_seen": "2026-12-07",
     "total_count": 22,
-    "days_seen": 1
-  },
-  "高開": {
-    "last_seen": "2026-12-07",
-    "total_count": 20,
     "days_seen": 1
   },
   "新制上路": {
@@ -9277,6 +9262,96 @@
   "https": {
     "last_seen": "2026-12-18",
     "total_count": 11,
+    "days_seen": 1
+  },
+  "管制": {
+    "last_seen": "2026-12-19",
+    "total_count": 20,
+    "days_seen": 1
+  },
+  "與產業": {
+    "last_seen": "2026-12-19",
+    "total_count": 18,
+    "days_seen": 1
+  },
+  "起漲": {
+    "last_seen": "2026-12-19",
+    "total_count": 16,
+    "days_seen": 1
+  },
+  "AAstocks": {
+    "last_seen": "2026-12-19",
+    "total_count": 16,
+    "days_seen": 1
+  },
+  "股異動丨": {
+    "last_seen": "2026-12-19",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "巫日": {
+    "last_seen": "2026-12-19",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "帶動美股": {
+    "last_seen": "2026-12-19",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "出口管制": {
+    "last_seen": "2026-12-19",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "黑名單": {
+    "last_seen": "2026-12-19",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "反手": {
+    "last_seen": "2026-12-19",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "UAnalyze": {
+    "last_seen": "2026-12-19",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "營建股": {
+    "last_seen": "2026-12-19",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "先進封": {
+    "last_seen": "2026-12-19",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "贏指標": {
+    "last_seen": "2026-12-19",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "將在": {
+    "last_seen": "2026-12-19",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "核電": {
+    "last_seen": "2026-12-19",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "敲進": {
+    "last_seen": "2026-12-19",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "Quote": {
+    "last_seen": "2026-12-19",
+    "total_count": 8,
     "days_seen": 1
   }
 }

@@ -312,8 +312,8 @@
     "total_count": 38
   },
   "前景": {
-    "first_promoted": "2026-10-09",
-    "total_count": 30
+    "first_promoted": "2026-12-19",
+    "total_count": 36
   },
   "上看": {
     "first_promoted": "2026-10-09",
@@ -776,7 +776,7 @@
     "total_count": 30
   },
   "高開": {
-    "first_promoted": "2026-11-10",
+    "first_promoted": "2026-12-19",
     "total_count": 34
   },
   "KOSPI": {
@@ -1278,5 +1278,9 @@
   "UAnalyze": {
     "first_promoted": "2026-12-18",
     "total_count": 37
+  },
+  "連三": {
+    "first_promoted": "2026-12-19",
+    "total_count": 34
   }
 }
