@@ -856,8 +856,8 @@
     "total_count": 38
   },
   "管制": {
-    "first_promoted": "2026-11-28",
-    "total_count": 34
+    "first_promoted": "2026-12-20",
+    "total_count": 30
   },
   "盤後大漲": {
     "first_promoted": "2026-11-18",
@@ -1282,5 +1282,9 @@
   "連三": {
     "first_promoted": "2026-12-19",
     "total_count": 34
+  },
+  "首選": {
+    "first_promoted": "2026-12-20",
+    "total_count": 36
   }
 }

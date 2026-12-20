@@ -5084,11 +5084,6 @@
     "total_count": 20,
     "days_seen": 2
   },
-  "首選": {
-    "last_seen": "2026-12-18",
-    "total_count": 24,
-    "days_seen": 2
-  },
   "殖利率攀升": {
     "last_seen": "2026-10-08",
     "total_count": 10,
@@ -5805,9 +5800,9 @@
     "days_seen": 1
   },
   "大陸": {
-    "last_seen": "2026-10-18",
-    "total_count": 16,
-    "days_seen": 1
+    "last_seen": "2026-12-20",
+    "total_count": 26,
+    "days_seen": 2
   },
   "評估全球經濟": {
     "last_seen": "2026-10-18",
@@ -9010,9 +9005,9 @@
     "days_seen": 1
   },
   "轉買": {
-    "last_seen": "2026-12-15",
-    "total_count": 14,
-    "days_seen": 1
+    "last_seen": "2026-12-20",
+    "total_count": 22,
+    "days_seen": 2
   },
   "亮點": {
     "last_seen": "2026-12-15",
@@ -9080,9 +9075,9 @@
     "days_seen": 1
   },
   "破底": {
-    "last_seen": "2026-12-16",
-    "total_count": 16,
-    "days_seen": 1
+    "last_seen": "2026-12-20",
+    "total_count": 26,
+    "days_seen": 2
   },
   "害美": {
     "last_seen": "2026-12-16",
@@ -9264,11 +9259,6 @@
     "total_count": 11,
     "days_seen": 1
   },
-  "管制": {
-    "last_seen": "2026-12-19",
-    "total_count": 20,
-    "days_seen": 1
-  },
   "與產業": {
     "last_seen": "2026-12-19",
     "total_count": 18,
@@ -9305,9 +9295,9 @@
     "days_seen": 1
   },
   "黑名單": {
-    "last_seen": "2026-12-19",
-    "total_count": 10,
-    "days_seen": 1
+    "last_seen": "2026-12-20",
+    "total_count": 24,
+    "days_seen": 2
   },
   "反手": {
     "last_seen": "2026-12-19",
@@ -9351,6 +9341,51 @@
   },
   "Quote": {
     "last_seen": "2026-12-19",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "台灣晶片": {
+    "last_seen": "2026-12-20",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "揭背後": {
+    "last_seen": "2026-12-20",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "德州": {
+    "last_seen": "2026-12-20",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "稱台灣晶片": {
+    "last_seen": "2026-12-20",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "追高": {
+    "last_seen": "2026-12-20",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "看增": {
+    "last_seen": "2026-12-20",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "前三": {
+    "last_seen": "2026-12-20",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "共創": {
+    "last_seen": "2026-12-20",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "通話": {
+    "last_seen": "2026-12-20",
     "total_count": 8,
     "days_seen": 1
   }
