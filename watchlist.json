@@ -2004,11 +2004,6 @@
     "total_count": 24,
     "days_seen": 2
   },
-  "iThome": {
-    "last_seen": "2026-12-03",
-    "total_count": 25,
-    "days_seen": 2
-  },
   "二季度": {
     "last_seen": "2026-08-14",
     "total_count": 24,
@@ -3529,11 +3524,6 @@
     "total_count": 12,
     "days_seen": 1
   },
-  "股半日": {
-    "last_seen": "2026-11-27",
-    "total_count": 26,
-    "days_seen": 3
-  },
   "今起": {
     "last_seen": "2026-09-14",
     "total_count": 10,
@@ -4735,9 +4725,9 @@
     "days_seen": 1
   },
   "日買超": {
-    "last_seen": "2026-10-02",
-    "total_count": 8,
-    "days_seen": 1
+    "last_seen": "2026-12-21",
+    "total_count": 16,
+    "days_seen": 2
   },
   "守住": {
     "last_seen": "2026-11-17",
@@ -5610,9 +5600,9 @@
     "days_seen": 2
   },
   "曝光": {
-    "last_seen": "2026-10-15",
-    "total_count": 12,
-    "days_seen": 1
+    "last_seen": "2026-12-21",
+    "total_count": 28,
+    "days_seen": 2
   },
   "高於": {
     "last_seen": "2026-10-15",
@@ -7083,11 +7073,6 @@
     "last_seen": "2026-11-07",
     "total_count": 10,
     "days_seen": 1
-  },
-  "現金": {
-    "last_seen": "2026-12-12",
-    "total_count": 24,
-    "days_seen": 2
   },
   "台積電進軍": {
     "last_seen": "2026-11-07",
@@ -8614,11 +8599,6 @@
     "total_count": 14,
     "days_seen": 1
   },
-  "電子盤": {
-    "last_seen": "2026-12-18",
-    "total_count": 28,
-    "days_seen": 2
-  },
   "觀點": {
     "last_seen": "2026-12-07",
     "total_count": 11,
@@ -8675,9 +8655,9 @@
     "days_seen": 1
   },
   "PQC": {
-    "last_seen": "2026-12-08",
-    "total_count": 10,
-    "days_seen": 1
+    "last_seen": "2026-12-21",
+    "total_count": 22,
+    "days_seen": 2
   },
   "安全概念股": {
     "last_seen": "2026-12-08",
@@ -8859,11 +8839,6 @@
     "total_count": 20,
     "days_seen": 1
   },
-  "量子": {
-    "last_seen": "2026-12-12",
-    "total_count": 20,
-    "days_seen": 1
-  },
   "航空股": {
     "last_seen": "2026-12-12",
     "total_count": 14,
@@ -9018,11 +8993,6 @@
     "last_seen": "2026-12-15",
     "total_count": 14,
     "days_seen": 1
-  },
-  "機器人概念股": {
-    "last_seen": "2026-12-17",
-    "total_count": 28,
-    "days_seen": 2
   },
   "今年漲幅": {
     "last_seen": "2026-12-16",
@@ -9204,15 +9174,10 @@
     "total_count": 22,
     "days_seen": 1
   },
-  "股領軍": {
-    "last_seen": "2026-12-18",
-    "total_count": 20,
-    "days_seen": 1
-  },
   "Financial": {
-    "last_seen": "2026-12-18",
-    "total_count": 18,
-    "days_seen": 1
+    "last_seen": "2026-12-21",
+    "total_count": 26,
+    "days_seen": 2
   },
   "股全線": {
     "last_seen": "2026-12-18",
@@ -9265,11 +9230,6 @@
     "days_seen": 1
   },
   "起漲": {
-    "last_seen": "2026-12-19",
-    "total_count": 16,
-    "days_seen": 1
-  },
-  "AAstocks": {
     "last_seen": "2026-12-19",
     "total_count": 16,
     "days_seen": 1
@@ -9340,9 +9300,9 @@
     "days_seen": 1
   },
   "Quote": {
-    "last_seen": "2026-12-19",
-    "total_count": 8,
-    "days_seen": 1
+    "last_seen": "2026-12-21",
+    "total_count": 18,
+    "days_seen": 2
   },
   "台灣晶片": {
     "last_seen": "2026-12-20",
@@ -9386,6 +9346,91 @@
   },
   "通話": {
     "last_seen": "2026-12-20",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "管制": {
+    "last_seen": "2026-12-21",
+    "total_count": 14,
+    "days_seen": 1
+  },
+  "法案": {
+    "last_seen": "2026-12-21",
+    "total_count": 14,
+    "days_seen": 1
+  },
+  "新能源": {
+    "last_seen": "2026-12-21",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "配置": {
+    "last_seen": "2026-12-21",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "通過": {
+    "last_seen": "2026-12-21",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "Golbal": {
+    "last_seen": "2026-12-21",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "Content": {
+    "last_seen": "2026-12-21",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "Token": {
+    "last_seen": "2026-12-21",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "外科技": {
+    "last_seen": "2026-12-21",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "連三": {
+    "last_seen": "2026-12-21",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "預測": {
+    "last_seen": "2026-12-21",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "現貨": {
+    "last_seen": "2026-12-21",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "應材": {
+    "last_seen": "2026-12-21",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "主流": {
+    "last_seen": "2026-12-21",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "下的": {
+    "last_seen": "2026-12-21",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "沽空": {
+    "last_seen": "2026-12-21",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "PwC": {
+    "last_seen": "2026-12-21",
     "total_count": 8,
     "days_seen": 1
   }
