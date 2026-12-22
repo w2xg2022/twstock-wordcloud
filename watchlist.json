@@ -34,11 +34,6 @@
     "total_count": 8,
     "days_seen": 1
   },
-  "創歷史": {
-    "last_seen": "2026-08-08",
-    "total_count": 26,
-    "days_seen": 2
-  },
   "指數首": {
     "last_seen": "2026-06-15",
     "total_count": 8,
@@ -2520,9 +2515,9 @@
     "days_seen": 1
   },
   "終止連": {
-    "last_seen": "2026-08-26",
-    "total_count": 16,
-    "days_seen": 1
+    "last_seen": "2026-12-22",
+    "total_count": 24,
+    "days_seen": 2
   },
   "技術面": {
     "last_seen": "2026-08-26",
@@ -3719,11 +3714,6 @@
     "total_count": 14,
     "days_seen": 1
   },
-  "科技股領": {
-    "last_seen": "2026-09-18",
-    "total_count": 22,
-    "days_seen": 1
-  },
   "美債殖利率": {
     "last_seen": "2026-09-18",
     "total_count": 20,
@@ -4905,9 +4895,9 @@
     "days_seen": 1
   },
   "IC": {
-    "last_seen": "2026-11-13",
-    "total_count": 18,
-    "days_seen": 2
+    "last_seen": "2026-12-22",
+    "total_count": 28,
+    "days_seen": 3
   },
   "聯網": {
     "last_seen": "2026-10-06",
@@ -5198,11 +5188,6 @@
     "last_seen": "2026-10-09",
     "total_count": 8,
     "days_seen": 1
-  },
-  "連四": {
-    "last_seen": "2026-11-03",
-    "total_count": 22,
-    "days_seen": 2
   },
   "合計": {
     "last_seen": "2026-10-09",
@@ -5590,9 +5575,9 @@
     "days_seen": 1
   },
   "失守月線": {
-    "last_seen": "2026-10-15",
-    "total_count": 12,
-    "days_seen": 1
+    "last_seen": "2026-12-22",
+    "total_count": 26,
+    "days_seen": 2
   },
   "盤中跌": {
     "last_seen": "2026-11-25",
@@ -6760,9 +6745,9 @@
     "days_seen": 1
   },
   "概念股集體": {
-    "last_seen": "2026-11-02",
-    "total_count": 8,
-    "days_seen": 1
+    "last_seen": "2026-12-22",
+    "total_count": 20,
+    "days_seen": 2
   },
   "避險需求": {
     "last_seen": "2026-11-02",
@@ -7160,9 +7145,9 @@
     "days_seen": 1
   },
   "進出": {
-    "last_seen": "2026-11-10",
-    "total_count": 8,
-    "days_seen": 1
+    "last_seen": "2026-12-22",
+    "total_count": 16,
+    "days_seen": 2
   },
   "還沒": {
     "last_seen": "2026-11-18",
@@ -8654,11 +8639,6 @@
     "total_count": 10,
     "days_seen": 1
   },
-  "PQC": {
-    "last_seen": "2026-12-21",
-    "total_count": 22,
-    "days_seen": 2
-  },
   "安全概念股": {
     "last_seen": "2026-12-08",
     "total_count": 8,
@@ -8705,9 +8685,9 @@
     "days_seen": 1
   },
   "逆風": {
-    "last_seen": "2026-12-09",
-    "total_count": 10,
-    "days_seen": 1
+    "last_seen": "2026-12-22",
+    "total_count": 18,
+    "days_seen": 2
   },
   "分散": {
     "last_seen": "2026-12-09",
@@ -9335,9 +9315,9 @@
     "days_seen": 1
   },
   "前三": {
-    "last_seen": "2026-12-20",
-    "total_count": 8,
-    "days_seen": 1
+    "last_seen": "2026-12-22",
+    "total_count": 16,
+    "days_seen": 2
   },
   "共創": {
     "last_seen": "2026-12-20",
@@ -9347,11 +9327,6 @@
   "通話": {
     "last_seen": "2026-12-20",
     "total_count": 8,
-    "days_seen": 1
-  },
-  "管制": {
-    "last_seen": "2026-12-21",
-    "total_count": 14,
     "days_seen": 1
   },
   "法案": {
@@ -9367,11 +9342,6 @@
   "配置": {
     "last_seen": "2026-12-21",
     "total_count": 12,
-    "days_seen": 1
-  },
-  "通過": {
-    "last_seen": "2026-12-21",
-    "total_count": 10,
     "days_seen": 1
   },
   "Golbal": {
@@ -9431,6 +9401,86 @@
   },
   "PwC": {
     "last_seen": "2026-12-21",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "買氣": {
+    "last_seen": "2026-12-22",
+    "total_count": 22,
+    "days_seen": 1
+  },
+  "晶片管制": {
+    "last_seen": "2026-12-22",
+    "total_count": 18,
+    "days_seen": 1
+  },
+  "網通": {
+    "last_seen": "2026-12-22",
+    "total_count": 18,
+    "days_seen": 1
+  },
+  "晶片出口管制": {
+    "last_seen": "2026-12-22",
+    "total_count": 16,
+    "days_seen": 1
+  },
+  "量子": {
+    "last_seen": "2026-12-22",
+    "total_count": 14,
+    "days_seen": 1
+  },
+  "攻漲停": {
+    "last_seen": "2026-12-22",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "十大": {
+    "last_seen": "2026-12-22",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "AASTOCKS": {
+    "last_seen": "2026-12-22",
+    "total_count": 9,
+    "days_seen": 1
+  },
+  "機器人概念股": {
+    "last_seen": "2026-12-22",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "股異動丨網": {
+    "last_seen": "2026-12-22",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "概念股持續": {
+    "last_seen": "2026-12-22",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "強攻漲停": {
+    "last_seen": "2026-12-22",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "連四漲": {
+    "last_seen": "2026-12-22",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "同步轉": {
+    "last_seen": "2026-12-22",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "報價": {
+    "last_seen": "2026-12-22",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "實驗": {
+    "last_seen": "2026-12-22",
     "total_count": 8,
     "days_seen": 1
   }

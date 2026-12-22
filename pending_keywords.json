@@ -856,8 +856,8 @@
     "total_count": 38
   },
   "管制": {
-    "first_promoted": "2026-12-20",
-    "total_count": 30
+    "first_promoted": "2026-12-22",
+    "total_count": 54
   },
   "盤後大漲": {
     "first_promoted": "2026-11-18",
@@ -1298,5 +1298,25 @@
   "iThome": {
     "first_promoted": "2026-12-21",
     "total_count": 33
+  },
+  "科技股領": {
+    "first_promoted": "2026-12-22",
+    "total_count": 48
+  },
+  "通過": {
+    "first_promoted": "2026-12-22",
+    "total_count": 30
+  },
+  "連四": {
+    "first_promoted": "2026-12-22",
+    "total_count": 40
+  },
+  "PQC": {
+    "first_promoted": "2026-12-22",
+    "total_count": 32
+  },
+  "創歷史": {
+    "first_promoted": "2026-12-22",
+    "total_count": 34
   }
 }
