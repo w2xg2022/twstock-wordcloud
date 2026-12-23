@@ -3925,9 +3925,9 @@
     "days_seen": 1
   },
   "稀土": {
-    "last_seen": "2026-09-21",
-    "total_count": 14,
-    "days_seen": 1
+    "last_seen": "2026-12-23",
+    "total_count": 24,
+    "days_seen": 2
   },
   "電子權值": {
     "last_seen": "2026-09-21",
@@ -6724,11 +6724,6 @@
     "total_count": 10,
     "days_seen": 1
   },
-  "重要": {
-    "last_seen": "2026-12-17",
-    "total_count": 28,
-    "days_seen": 3
-  },
   "回升": {
     "last_seen": "2026-11-02",
     "total_count": 10,
@@ -6930,9 +6925,9 @@
     "days_seen": 1
   },
   "逆勢漲": {
-    "last_seen": "2026-11-05",
-    "total_count": 8,
-    "days_seen": 1
+    "last_seen": "2026-12-23",
+    "total_count": 18,
+    "days_seen": 2
   },
   "姚淳耀": {
     "last_seen": "2026-11-05",
@@ -7274,11 +7269,6 @@
     "total_count": 8,
     "days_seen": 1
   },
-  "芯片": {
-    "last_seen": "2026-11-17",
-    "total_count": 18,
-    "days_seen": 2
-  },
   "壓抑": {
     "last_seen": "2026-11-13",
     "total_count": 8,
@@ -7425,9 +7415,9 @@
     "days_seen": 2
   },
   "禁令": {
-    "last_seen": "2026-11-17",
-    "total_count": 12,
-    "days_seen": 1
+    "last_seen": "2026-12-23",
+    "total_count": 22,
+    "days_seen": 2
   },
   "辭職": {
     "last_seen": "2026-11-17",
@@ -8010,9 +8000,9 @@
     "days_seen": 1
   },
   "創意": {
-    "last_seen": "2026-12-09",
-    "total_count": 20,
-    "days_seen": 2
+    "last_seen": "2026-12-23",
+    "total_count": 29,
+    "days_seen": 3
   },
   "直播": {
     "last_seen": "2026-11-27",
@@ -8879,11 +8869,6 @@
     "total_count": 24,
     "days_seen": 1
   },
-  "MINIMAX": {
-    "last_seen": "2026-12-12",
-    "total_count": 22,
-    "days_seen": 1
-  },
   "蒸發": {
     "last_seen": "2026-12-12",
     "total_count": 16,
@@ -9154,11 +9139,6 @@
     "total_count": 22,
     "days_seen": 1
   },
-  "Financial": {
-    "last_seen": "2026-12-21",
-    "total_count": 26,
-    "days_seen": 2
-  },
   "股全線": {
     "last_seen": "2026-12-18",
     "total_count": 16,
@@ -9229,11 +9209,6 @@
     "total_count": 10,
     "days_seen": 1
   },
-  "出口管制": {
-    "last_seen": "2026-12-19",
-    "total_count": 10,
-    "days_seen": 1
-  },
   "黑名單": {
     "last_seen": "2026-12-20",
     "total_count": 24,
@@ -9245,9 +9220,9 @@
     "days_seen": 1
   },
   "UAnalyze": {
-    "last_seen": "2026-12-19",
-    "total_count": 10,
-    "days_seen": 1
+    "last_seen": "2026-12-23",
+    "total_count": 19,
+    "days_seen": 2
   },
   "營建股": {
     "last_seen": "2026-12-19",
@@ -9409,19 +9384,9 @@
     "total_count": 22,
     "days_seen": 1
   },
-  "晶片管制": {
-    "last_seen": "2026-12-22",
-    "total_count": 18,
-    "days_seen": 1
-  },
   "網通": {
     "last_seen": "2026-12-22",
     "total_count": 18,
-    "days_seen": 1
-  },
-  "晶片出口管制": {
-    "last_seen": "2026-12-22",
-    "total_count": 16,
     "days_seen": 1
   },
   "量子": {
@@ -9439,15 +9404,10 @@
     "total_count": 12,
     "days_seen": 1
   },
-  "AASTOCKS": {
-    "last_seen": "2026-12-22",
-    "total_count": 9,
-    "days_seen": 1
-  },
   "機器人概念股": {
-    "last_seen": "2026-12-22",
-    "total_count": 8,
-    "days_seen": 1
+    "last_seen": "2026-12-23",
+    "total_count": 18,
+    "days_seen": 2
   },
   "股異動丨網": {
     "last_seen": "2026-12-22",
@@ -9482,6 +9442,71 @@
   "實驗": {
     "last_seen": "2026-12-22",
     "total_count": 8,
+    "days_seen": 1
+  },
+  "通過": {
+    "last_seen": "2026-12-23",
+    "total_count": 22,
+    "days_seen": 1
+  },
+  "反制": {
+    "last_seen": "2026-12-23",
+    "total_count": 18,
+    "days_seen": 1
+  },
+  "電子盤": {
+    "last_seen": "2026-12-23",
+    "total_count": 16,
+    "days_seen": 1
+  },
+  "收緊": {
+    "last_seen": "2026-12-23",
+    "total_count": 14,
+    "days_seen": 1
+  },
+  "期指": {
+    "last_seen": "2026-12-23",
+    "total_count": 14,
+    "days_seen": 1
+  },
+  "拖累科技股": {
+    "last_seen": "2026-12-23",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "晶片法案": {
+    "last_seen": "2026-12-23",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "上漲": {
+    "last_seen": "2026-12-23",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "消費者信心": {
+    "last_seen": "2026-12-23",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "FTC": {
+    "last_seen": "2026-12-23",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "Cintas": {
+    "last_seen": "2026-12-23",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "UniFirst": {
+    "last_seen": "2026-12-23",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "iThome": {
+    "last_seen": "2026-12-23",
+    "total_count": 9,
     "days_seen": 1
   }
 }
