@@ -280,8 +280,8 @@
     "total_count": 32
   },
   "連假前": {
-    "first_promoted": "2026-10-08",
-    "total_count": 38
+    "first_promoted": "2026-12-24",
+    "total_count": 32
   },
   "概念股集體": {
     "first_promoted": "2026-10-08",
@@ -944,8 +944,8 @@
     "total_count": 40
   },
   "機器人概念股": {
-    "first_promoted": "2026-12-21",
-    "total_count": 42
+    "first_promoted": "2026-12-24",
+    "total_count": 38
   },
   "年最": {
     "first_promoted": "2026-11-24",
@@ -1036,7 +1036,7 @@
     "total_count": 116
   },
   "經濟數據": {
-    "first_promoted": "2026-12-02",
+    "first_promoted": "2026-12-24",
     "total_count": 32
   },
   "GTC": {
@@ -1342,5 +1342,33 @@
   "晶片出口管制": {
     "first_promoted": "2026-12-23",
     "total_count": 44
+  },
+  "Continental": {
+    "first_promoted": "2026-12-24",
+    "total_count": 48
+  },
+  "Resources": {
+    "first_promoted": "2026-12-24",
+    "total_count": 48
+  },
+  "CLR": {
+    "first_promoted": "2026-12-24",
+    "total_count": 48
+  },
+  "貿易休戰": {
+    "first_promoted": "2026-12-24",
+    "total_count": 38
+  },
+  "聖誕": {
+    "first_promoted": "2026-12-24",
+    "total_count": 32
+  },
+  "稀土": {
+    "first_promoted": "2026-12-24",
+    "total_count": 40
+  },
+  "機械": {
+    "first_promoted": "2026-12-24",
+    "total_count": 30
   }
 }
