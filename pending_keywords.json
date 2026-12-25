@@ -148,8 +148,8 @@
     "total_count": 42
   },
   "外資持股": {
-    "first_promoted": "2026-12-05",
-    "total_count": 38
+    "first_promoted": "2026-12-25",
+    "total_count": 30
   },
   "績效": {
     "first_promoted": "2026-10-24",
@@ -1176,8 +1176,8 @@
     "total_count": 30
   },
   "買入": {
-    "first_promoted": "2026-12-12",
-    "total_count": 40
+    "first_promoted": "2026-12-25",
+    "total_count": 36
   },
   "Quote": {
     "first_promoted": "2026-12-18",
@@ -1332,8 +1332,8 @@
     "total_count": 40
   },
   "AASTOCKS": {
-    "first_promoted": "2026-12-23",
-    "total_count": 44
+    "first_promoted": "2026-12-25",
+    "total_count": 49
   },
   "國半導體": {
     "first_promoted": "2026-12-23",
@@ -1360,7 +1360,7 @@
     "total_count": 38
   },
   "聖誕": {
-    "first_promoted": "2026-12-24",
+    "first_promoted": "2026-12-25",
     "total_count": 32
   },
   "稀土": {
@@ -1370,5 +1370,21 @@
   "機械": {
     "first_promoted": "2026-12-24",
     "total_count": 30
+  },
+  "法案": {
+    "first_promoted": "2026-12-25",
+    "total_count": 38
+  },
+  "科創": {
+    "first_promoted": "2026-12-25",
+    "total_count": 44
+  },
+  "機器人概念": {
+    "first_promoted": "2026-12-25",
+    "total_count": 36
+  },
+  "SZ": {
+    "first_promoted": "2026-12-25",
+    "total_count": 38
   }
 }

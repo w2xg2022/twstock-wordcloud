@@ -1135,9 +1135,9 @@
     "days_seen": 1
   },
   "概念股走": {
-    "last_seen": "2026-07-22",
-    "total_count": 14,
-    "days_seen": 1
+    "last_seen": "2026-12-25",
+    "total_count": 22,
+    "days_seen": 2
   },
   "智譜": {
     "last_seen": "2026-07-22",
@@ -2223,11 +2223,6 @@
     "last_seen": "2026-08-18",
     "total_count": 16,
     "days_seen": 1
-  },
-  "科創": {
-    "last_seen": "2026-11-17",
-    "total_count": 28,
-    "days_seen": 2
   },
   "死亡": {
     "last_seen": "2026-08-18",
@@ -5879,11 +5874,6 @@
     "total_count": 16,
     "days_seen": 1
   },
-  "機器人概念": {
-    "last_seen": "2026-12-08",
-    "total_count": 22,
-    "days_seen": 2
-  },
   "回測季線": {
     "last_seen": "2026-10-20",
     "total_count": 12,
@@ -8004,11 +7994,6 @@
     "total_count": 10,
     "days_seen": 1
   },
-  "SZ": {
-    "last_seen": "2026-12-12",
-    "total_count": 28,
-    "days_seen": 2
-  },
   "將出席台積電": {
     "last_seen": "2026-11-27",
     "total_count": 8,
@@ -8580,9 +8565,9 @@
     "days_seen": 1
   },
   "比特幣": {
-    "last_seen": "2026-12-07",
-    "total_count": 8,
-    "days_seen": 1
+    "last_seen": "2026-12-25",
+    "total_count": 18,
+    "days_seen": 2
   },
   "密碼學": {
     "last_seen": "2026-12-07",
@@ -8844,11 +8829,6 @@
     "total_count": 24,
     "days_seen": 2
   },
-  "買入": {
-    "last_seen": "2026-12-12",
-    "total_count": 24,
-    "days_seen": 1
-  },
   "蒸發": {
     "last_seen": "2026-12-12",
     "total_count": 16,
@@ -8871,11 +8851,6 @@
   },
   "執行長": {
     "last_seen": "2026-12-12",
-    "total_count": 12,
-    "days_seen": 1
-  },
-  "外資持股": {
-    "last_seen": "2026-12-13",
     "total_count": 12,
     "days_seen": 1
   },
@@ -9230,9 +9205,9 @@
     "days_seen": 1
   },
   "敲進": {
-    "last_seen": "2026-12-19",
-    "total_count": 8,
-    "days_seen": 1
+    "last_seen": "2026-12-25",
+    "total_count": 20,
+    "days_seen": 2
   },
   "Quote": {
     "last_seen": "2026-12-24",
@@ -9282,11 +9257,6 @@
   "通話": {
     "last_seen": "2026-12-20",
     "total_count": 8,
-    "days_seen": 1
-  },
-  "法案": {
-    "last_seen": "2026-12-21",
-    "total_count": 14,
     "days_seen": 1
   },
   "新能源": {
@@ -9484,11 +9454,6 @@
     "total_count": 9,
     "days_seen": 1
   },
-  "AASTOCKS": {
-    "last_seen": "2026-12-24",
-    "total_count": 29,
-    "days_seen": 1
-  },
   "平安夜": {
     "last_seen": "2026-12-24",
     "total_count": 28,
@@ -9505,9 +9470,9 @@
     "days_seen": 1
   },
   "cc": {
-    "last_seen": "2026-12-24",
-    "total_count": 18,
-    "days_seen": 1
+    "last_seen": "2026-12-25",
+    "total_count": 27,
+    "days_seen": 2
   },
   "貿易休兵": {
     "last_seen": "2026-12-24",
@@ -9530,9 +9495,9 @@
     "days_seen": 1
   },
   "vocus": {
-    "last_seen": "2026-12-24",
-    "total_count": 13,
-    "days_seen": 1
+    "last_seen": "2026-12-25",
+    "total_count": 22,
+    "days_seen": 2
   },
   "現金": {
     "last_seen": "2026-12-24",
@@ -9552,6 +9517,91 @@
   "解讀": {
     "last_seen": "2026-12-24",
     "total_count": 10,
+    "days_seen": 1
+  },
+  "加碼台積電": {
+    "last_seen": "2026-12-25",
+    "total_count": 22,
+    "days_seen": 1
+  },
+  "稀土": {
+    "last_seen": "2026-12-25",
+    "total_count": 20,
+    "days_seen": 1
+  },
+  "貿易休戰": {
+    "last_seen": "2026-12-25",
+    "total_count": 18,
+    "days_seen": 1
+  },
+  "雲林": {
+    "last_seen": "2026-12-25",
+    "total_count": 18,
+    "days_seen": 1
+  },
+  "將簽": {
+    "last_seen": "2026-12-25",
+    "total_count": 14,
+    "days_seen": 1
+  },
+  "雲林縣": {
+    "last_seen": "2026-12-25",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "耶誕": {
+    "last_seen": "2026-12-25",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "芯片": {
+    "last_seen": "2026-12-25",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "就任": {
+    "last_seen": "2026-12-25",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "縣長": {
+    "last_seen": "2026-12-25",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "庫藏股": {
+    "last_seen": "2026-12-25",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "重要": {
+    "last_seen": "2026-12-25",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "公文": {
+    "last_seen": "2026-12-25",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "就職": {
+    "last_seen": "2026-12-25",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "產能利用率": {
+    "last_seen": "2026-12-25",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "晶片管制": {
+    "last_seen": "2026-12-25",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "休兵延長": {
+    "last_seen": "2026-12-25",
+    "total_count": 8,
     "days_seen": 1
   }
 }
