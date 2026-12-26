@@ -1228,8 +1228,8 @@
     "total_count": 34
   },
   "SUN": {
-    "first_promoted": "2026-12-16",
-    "total_count": 43
+    "first_promoted": "2026-12-26",
+    "total_count": 40
   },
   "勞動": {
     "first_promoted": "2026-12-16",
@@ -1320,12 +1320,12 @@
     "total_count": 34
   },
   "晶片管制": {
-    "first_promoted": "2026-12-23",
-    "total_count": 70
+    "first_promoted": "2026-12-26",
+    "total_count": 34
   },
   "出口管制": {
-    "first_promoted": "2026-12-23",
-    "total_count": 50
+    "first_promoted": "2026-12-26",
+    "total_count": 40
   },
   "管制法案": {
     "first_promoted": "2026-12-23",
@@ -1364,8 +1364,8 @@
     "total_count": 32
   },
   "稀土": {
-    "first_promoted": "2026-12-24",
-    "total_count": 40
+    "first_promoted": "2026-12-26",
+    "total_count": 34
   },
   "機械": {
     "first_promoted": "2026-12-24",
@@ -1386,5 +1386,25 @@
   "SZ": {
     "first_promoted": "2026-12-25",
     "total_count": 38
+  },
+  "駭客": {
+    "first_promoted": "2026-12-26",
+    "total_count": 30
+  },
+  "cc": {
+    "first_promoted": "2026-12-26",
+    "total_count": 41
+  },
+  "vocus": {
+    "first_promoted": "2026-12-26",
+    "total_count": 35
+  },
+  "雲林": {
+    "first_promoted": "2026-12-26",
+    "total_count": 30
+  },
+  "貿易": {
+    "first_promoted": "2026-12-26",
+    "total_count": 32
   }
 }

@@ -385,9 +385,9 @@
     "days_seen": 1
   },
   "公告": {
-    "last_seen": "2026-06-30",
-    "total_count": 10,
-    "days_seen": 1
+    "last_seen": "2026-12-26",
+    "total_count": 20,
+    "days_seen": 2
   },
   "美股三大指數": {
     "last_seen": "2026-09-16",
@@ -4143,11 +4143,6 @@
     "last_seen": "2026-09-24",
     "total_count": 12,
     "days_seen": 1
-  },
-  "貿易": {
-    "last_seen": "2026-12-09",
-    "total_count": 22,
-    "days_seen": 2
   },
   "報酬率": {
     "last_seen": "2026-09-24",
@@ -8814,11 +8809,6 @@
     "total_count": 12,
     "days_seen": 1
   },
-  "駭客": {
-    "last_seen": "2026-12-12",
-    "total_count": 12,
-    "days_seen": 1
-  },
   "加倉": {
     "last_seen": "2026-12-12",
     "total_count": 12,
@@ -8995,11 +8985,6 @@
     "days_seen": 2
   },
   "走向": {
-    "last_seen": "2026-12-16",
-    "total_count": 22,
-    "days_seen": 1
-  },
-  "SUN": {
     "last_seen": "2026-12-16",
     "total_count": 22,
     "days_seen": 1
@@ -9215,9 +9200,9 @@
     "days_seen": 3
   },
   "台灣晶片": {
-    "last_seen": "2026-12-20",
-    "total_count": 12,
-    "days_seen": 1
+    "last_seen": "2026-12-26",
+    "total_count": 22,
+    "days_seen": 2
   },
   "揭背後": {
     "last_seen": "2026-12-20",
@@ -9350,9 +9335,9 @@
     "days_seen": 1
   },
   "十大": {
-    "last_seen": "2026-12-22",
-    "total_count": 12,
-    "days_seen": 1
+    "last_seen": "2026-12-26",
+    "total_count": 24,
+    "days_seen": 2
   },
   "股異動丨網": {
     "last_seen": "2026-12-22",
@@ -9469,11 +9454,6 @@
     "total_count": 20,
     "days_seen": 1
   },
-  "cc": {
-    "last_seen": "2026-12-25",
-    "total_count": 27,
-    "days_seen": 2
-  },
   "貿易休兵": {
     "last_seen": "2026-12-24",
     "total_count": 16,
@@ -9484,20 +9464,10 @@
     "total_count": 16,
     "days_seen": 1
   },
-  "出口管制": {
-    "last_seen": "2026-12-24",
-    "total_count": 14,
-    "days_seen": 1
-  },
   "Financial": {
     "last_seen": "2026-12-24",
     "total_count": 14,
     "days_seen": 1
-  },
-  "vocus": {
-    "last_seen": "2026-12-25",
-    "total_count": 22,
-    "days_seen": 2
   },
   "現金": {
     "last_seen": "2026-12-24",
@@ -9524,30 +9494,20 @@
     "total_count": 22,
     "days_seen": 1
   },
-  "稀土": {
-    "last_seen": "2026-12-25",
-    "total_count": 20,
-    "days_seen": 1
-  },
   "貿易休戰": {
     "last_seen": "2026-12-25",
     "total_count": 18,
     "days_seen": 1
   },
-  "雲林": {
-    "last_seen": "2026-12-25",
-    "total_count": 18,
-    "days_seen": 1
-  },
   "將簽": {
-    "last_seen": "2026-12-25",
-    "total_count": 14,
-    "days_seen": 1
+    "last_seen": "2026-12-26",
+    "total_count": 26,
+    "days_seen": 2
   },
   "雲林縣": {
-    "last_seen": "2026-12-25",
-    "total_count": 12,
-    "days_seen": 1
+    "last_seen": "2026-12-26",
+    "total_count": 20,
+    "days_seen": 2
   },
   "耶誕": {
     "last_seen": "2026-12-25",
@@ -9594,13 +9554,88 @@
     "total_count": 8,
     "days_seen": 1
   },
-  "晶片管制": {
+  "休兵延長": {
     "last_seen": "2026-12-25",
     "total_count": 8,
     "days_seen": 1
   },
-  "休兵延長": {
-    "last_seen": "2026-12-25",
+  "管制法案": {
+    "last_seen": "2026-12-26",
+    "total_count": 20,
+    "days_seen": 1
+  },
+  "科創": {
+    "last_seen": "2026-12-26",
+    "total_count": 18,
+    "days_seen": 1
+  },
+  "晶片管制法": {
+    "last_seen": "2026-12-26",
+    "total_count": 16,
+    "days_seen": 1
+  },
+  "AASTOCKS": {
+    "last_seen": "2026-12-26",
+    "total_count": 16,
+    "days_seen": 1
+  },
+  "簽署": {
+    "last_seen": "2026-12-26",
+    "total_count": 14,
+    "days_seen": 1
+  },
+  "三大產業園區": {
+    "last_seen": "2026-12-26",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "聖誕": {
+    "last_seen": "2026-12-26",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "晶片管制法案": {
+    "last_seen": "2026-12-26",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "封關": {
+    "last_seen": "2026-12-26",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "FDI": {
+    "last_seen": "2026-12-26",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "天下": {
+    "last_seen": "2026-12-26",
+    "total_count": 9,
+    "days_seen": 1
+  },
+  "晶片出口管制": {
+    "last_seen": "2026-12-26",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "中國證監會": {
+    "last_seen": "2026-12-26",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "設備進口": {
+    "last_seen": "2026-12-26",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "將簽署": {
+    "last_seen": "2026-12-26",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "套牢": {
+    "last_seen": "2026-12-26",
     "total_count": 8,
     "days_seen": 1
   }
