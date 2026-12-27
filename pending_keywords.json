@@ -856,8 +856,8 @@
     "total_count": 38
   },
   "管制": {
-    "first_promoted": "2026-12-23",
-    "total_count": 100
+    "first_promoted": "2026-12-27",
+    "total_count": 52
   },
   "盤後大漲": {
     "first_promoted": "2026-11-18",
@@ -1180,11 +1180,11 @@
     "total_count": 36
   },
   "Quote": {
-    "first_promoted": "2026-12-18",
-    "total_count": 32
+    "first_promoted": "2026-12-27",
+    "total_count": 40
   },
   "Golbal": {
-    "first_promoted": "2026-12-18",
+    "first_promoted": "2026-12-27",
     "total_count": 32
   },
   "Content": {
@@ -1332,8 +1332,8 @@
     "total_count": 40
   },
   "AASTOCKS": {
-    "first_promoted": "2026-12-25",
-    "total_count": 49
+    "first_promoted": "2026-12-27",
+    "total_count": 34
   },
   "國半導體": {
     "first_promoted": "2026-12-23",
@@ -1405,6 +1405,10 @@
   },
   "貿易": {
     "first_promoted": "2026-12-26",
+    "total_count": 32
+  },
+  "十大": {
+    "first_promoted": "2026-12-27",
     "total_count": 32
   }
 }
