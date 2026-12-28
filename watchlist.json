@@ -595,9 +595,9 @@
     "days_seen": 1
   },
   "大洗": {
-    "last_seen": "2026-07-06",
-    "total_count": 18,
-    "days_seen": 1
+    "last_seen": "2026-12-28",
+    "total_count": 26,
+    "days_seen": 2
   },
   "高盛": {
     "last_seen": "2026-07-12",
@@ -1195,9 +1195,9 @@
     "days_seen": 1
   },
   "空間": {
-    "last_seen": "2026-07-25",
-    "total_count": 14,
-    "days_seen": 1
+    "last_seen": "2026-12-28",
+    "total_count": 24,
+    "days_seen": 2
   },
   "酪梨": {
     "last_seen": "2026-07-25",
@@ -1238,11 +1238,6 @@
     "last_seen": "2026-11-16",
     "total_count": 20,
     "days_seen": 2
-  },
-  "事件": {
-    "last_seen": "2026-12-04",
-    "total_count": 28,
-    "days_seen": 3
   },
   "線仍": {
     "last_seen": "2026-07-26",
@@ -1688,11 +1683,6 @@
     "last_seen": "2026-08-06",
     "total_count": 16,
     "days_seen": 1
-  },
-  "一度跌": {
-    "last_seen": "2026-12-08",
-    "total_count": 22,
-    "days_seen": 2
   },
   "股回檔": {
     "last_seen": "2026-08-17",
@@ -2665,9 +2655,9 @@
     "days_seen": 1
   },
   "供應商": {
-    "last_seen": "2026-08-30",
-    "total_count": 8,
-    "days_seen": 1
+    "last_seen": "2026-12-28",
+    "total_count": 16,
+    "days_seen": 2
   },
   "考驗": {
     "last_seen": "2026-09-02",
@@ -6035,9 +6025,9 @@
     "days_seen": 1
   },
   "電池": {
-    "last_seen": "2026-10-22",
-    "total_count": 12,
-    "days_seen": 1
+    "last_seen": "2026-12-28",
+    "total_count": 24,
+    "days_seen": 2
   },
   "再跌": {
     "last_seen": "2026-10-22",
@@ -8970,9 +8960,9 @@
     "days_seen": 1
   },
   "系統": {
-    "last_seen": "2026-12-16",
-    "total_count": 16,
-    "days_seen": 1
+    "last_seen": "2026-12-28",
+    "total_count": 26,
+    "days_seen": 2
   },
   "確定": {
     "last_seen": "2026-12-16",
@@ -9105,9 +9095,9 @@
     "days_seen": 1
   },
   "成交額": {
-    "last_seen": "2026-12-18",
-    "total_count": 12,
-    "days_seen": 1
+    "last_seen": "2026-12-28",
+    "total_count": 20,
+    "days_seen": 2
   },
   "大漲逾": {
     "last_seen": "2026-12-18",
@@ -9350,9 +9340,9 @@
     "days_seen": 1
   },
   "報價": {
-    "last_seen": "2026-12-22",
-    "total_count": 8,
-    "days_seen": 1
+    "last_seen": "2026-12-28",
+    "total_count": 27,
+    "days_seen": 2
   },
   "實驗": {
     "last_seen": "2026-12-22",
@@ -9369,11 +9359,6 @@
     "total_count": 18,
     "days_seen": 1
   },
-  "電子盤": {
-    "last_seen": "2026-12-24",
-    "total_count": 26,
-    "days_seen": 2
-  },
   "收緊": {
     "last_seen": "2026-12-23",
     "total_count": 14,
@@ -9389,15 +9374,10 @@
     "total_count": 12,
     "days_seen": 1
   },
-  "晶片法案": {
-    "last_seen": "2026-12-24",
-    "total_count": 24,
-    "days_seen": 2
-  },
   "上漲": {
-    "last_seen": "2026-12-23",
-    "total_count": 12,
-    "days_seen": 1
+    "last_seen": "2026-12-28",
+    "total_count": 28,
+    "days_seen": 2
   },
   "消費者信心": {
     "last_seen": "2026-12-23",
@@ -9564,17 +9544,7 @@
     "total_count": 12,
     "days_seen": 1
   },
-  "聖誕": {
-    "last_seen": "2026-12-27",
-    "total_count": 26,
-    "days_seen": 2
-  },
   "晶片管制法案": {
-    "last_seen": "2026-12-26",
-    "total_count": 10,
-    "days_seen": 1
-  },
-  "封關": {
     "last_seen": "2026-12-26",
     "total_count": 10,
     "days_seen": 1
@@ -9614,40 +9584,15 @@
     "total_count": 8,
     "days_seen": 1
   },
-  "優勢": {
-    "last_seen": "2026-12-27",
-    "total_count": 26,
-    "days_seen": 1
-  },
   "管中閔": {
     "last_seen": "2026-12-27",
     "total_count": 20,
     "days_seen": 1
   },
-  "vocus": {
-    "last_seen": "2026-12-27",
-    "total_count": 20,
-    "days_seen": 1
-  },
-  "晶片管制": {
-    "last_seen": "2026-12-27",
-    "total_count": 18,
-    "days_seen": 1
-  },
-  "法案": {
-    "last_seen": "2026-12-27",
-    "total_count": 18,
-    "days_seen": 1
-  },
-  "cc": {
-    "last_seen": "2026-12-27",
-    "total_count": 16,
-    "days_seen": 1
-  },
   "出口管制": {
-    "last_seen": "2026-12-27",
-    "total_count": 12,
-    "days_seen": 1
+    "last_seen": "2026-12-28",
+    "total_count": 22,
+    "days_seen": 2
   },
   "掏空": {
     "last_seen": "2026-12-27",
@@ -9696,6 +9641,56 @@
   },
   "對賭": {
     "last_seen": "2026-12-27",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "PQC": {
+    "last_seen": "2026-12-28",
+    "total_count": 22,
+    "days_seen": 1
+  },
+  "AASTOCKS": {
+    "last_seen": "2026-12-28",
+    "total_count": 21,
+    "days_seen": 1
+  },
+  "財經新聞": {
+    "last_seen": "2026-12-28",
+    "total_count": 19,
+    "days_seen": 1
+  },
+  "半日跌": {
+    "last_seen": "2026-12-28",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "汽車股": {
+    "last_seen": "2026-12-28",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "拒簽": {
+    "last_seen": "2026-12-28",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "假後": {
+    "last_seen": "2026-12-28",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "CES": {
+    "last_seen": "2026-12-28",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "微型商辦": {
+    "last_seen": "2026-12-28",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "是美國": {
+    "last_seen": "2026-12-28",
     "total_count": 8,
     "days_seen": 1
   }
