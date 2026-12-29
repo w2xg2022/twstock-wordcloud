@@ -2479,11 +2479,6 @@
     "total_count": 26,
     "days_seen": 2
   },
-  "倒數": {
-    "last_seen": "2026-08-26",
-    "total_count": 18,
-    "days_seen": 1
-  },
   "揭曉": {
     "last_seen": "2026-09-06",
     "total_count": 26,
@@ -5250,9 +5245,9 @@
     "days_seen": 1
   },
   "打擊": {
-    "last_seen": "2026-10-10",
-    "total_count": 8,
-    "days_seen": 1
+    "last_seen": "2026-12-29",
+    "total_count": 18,
+    "days_seen": 2
   },
   "受矚": {
     "last_seen": "2026-10-10",
@@ -7959,11 +7954,6 @@
     "total_count": 14,
     "days_seen": 1
   },
-  "創意": {
-    "last_seen": "2026-12-23",
-    "total_count": 29,
-    "days_seen": 3
-  },
   "直播": {
     "last_seen": "2026-11-27",
     "total_count": 12,
@@ -8465,9 +8455,9 @@
     "days_seen": 1
   },
   "威脅": {
-    "last_seen": "2026-12-06",
-    "total_count": 10,
-    "days_seen": 1
+    "last_seen": "2026-12-29",
+    "total_count": 26,
+    "days_seen": 2
   },
   "CCS": {
     "last_seen": "2026-12-06",
@@ -8984,11 +8974,6 @@
     "total_count": 18,
     "days_seen": 1
   },
-  "先進製程": {
-    "last_seen": "2026-12-16",
-    "total_count": 16,
-    "days_seen": 1
-  },
   "來新低": {
     "last_seen": "2026-12-16",
     "total_count": 16,
@@ -9100,9 +9085,9 @@
     "days_seen": 2
   },
   "大漲逾": {
-    "last_seen": "2026-12-18",
-    "total_count": 12,
-    "days_seen": 1
+    "last_seen": "2026-12-29",
+    "total_count": 22,
+    "days_seen": 2
   },
   "收斂": {
     "last_seen": "2026-12-18",
@@ -9238,11 +9223,6 @@
     "last_seen": "2026-12-21",
     "total_count": 12,
     "days_seen": 1
-  },
-  "Content": {
-    "last_seen": "2026-12-27",
-    "total_count": 22,
-    "days_seen": 2
   },
   "Token": {
     "last_seen": "2026-12-21",
@@ -9424,11 +9404,6 @@
     "total_count": 16,
     "days_seen": 1
   },
-  "Financial": {
-    "last_seen": "2026-12-24",
-    "total_count": 14,
-    "days_seen": 1
-  },
   "現金": {
     "last_seen": "2026-12-27",
     "total_count": 22,
@@ -9495,9 +9470,9 @@
     "days_seen": 1
   },
   "重要": {
-    "last_seen": "2026-12-25",
-    "total_count": 10,
-    "days_seen": 1
+    "last_seen": "2026-12-29",
+    "total_count": 20,
+    "days_seen": 2
   },
   "公文": {
     "last_seen": "2026-12-25",
@@ -9589,11 +9564,6 @@
     "total_count": 20,
     "days_seen": 1
   },
-  "出口管制": {
-    "last_seen": "2026-12-28",
-    "total_count": 22,
-    "days_seen": 2
-  },
   "掏空": {
     "last_seen": "2026-12-27",
     "total_count": 12,
@@ -9615,9 +9585,9 @@
     "days_seen": 1
   },
   "駭客": {
-    "last_seen": "2026-12-27",
-    "total_count": 10,
-    "days_seen": 1
+    "last_seen": "2026-12-29",
+    "total_count": 24,
+    "days_seen": 2
   },
   "鑽石": {
     "last_seen": "2026-12-27",
@@ -9647,11 +9617,6 @@
   "PQC": {
     "last_seen": "2026-12-28",
     "total_count": 22,
-    "days_seen": 1
-  },
-  "AASTOCKS": {
-    "last_seen": "2026-12-28",
-    "total_count": 21,
     "days_seen": 1
   },
   "財經新聞": {
@@ -9692,6 +9657,81 @@
   "是美國": {
     "last_seen": "2026-12-28",
     "total_count": 8,
+    "days_seen": 1
+  },
+  "空襲古巴": {
+    "last_seen": "2026-12-29",
+    "total_count": 28,
+    "days_seen": 1
+  },
+  "vocus": {
+    "last_seen": "2026-12-29",
+    "total_count": 25,
+    "days_seen": 1
+  },
+  "傳媒": {
+    "last_seen": "2026-12-29",
+    "total_count": 21,
+    "days_seen": 1
+  },
+  "股期指": {
+    "last_seen": "2026-12-29",
+    "total_count": 20,
+    "days_seen": 1
+  },
+  "電子盤": {
+    "last_seen": "2026-12-29",
+    "total_count": 20,
+    "days_seen": 1
+  },
+  "cc": {
+    "last_seen": "2026-12-29",
+    "total_count": 18,
+    "days_seen": 1
+  },
+  "大型科技股": {
+    "last_seen": "2026-12-29",
+    "total_count": 16,
+    "days_seen": 1
+  },
+  "Quote": {
+    "last_seen": "2026-12-29",
+    "total_count": 16,
+    "days_seen": 1
+  },
+  "Golbal": {
+    "last_seen": "2026-12-29",
+    "total_count": 16,
+    "days_seen": 1
+  },
+  "稀土": {
+    "last_seen": "2026-12-29",
+    "total_count": 14,
+    "days_seen": 1
+  },
+  "古巴局勢": {
+    "last_seen": "2026-12-29",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "十大": {
+    "last_seen": "2026-12-29",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "勒索": {
+    "last_seen": "2026-12-29",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "每日": {
+    "last_seen": "2026-12-29",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "造好": {
+    "last_seen": "2026-12-29",
+    "total_count": 10,
     "days_seen": 1
   }
 }

@@ -168,7 +168,7 @@
     "total_count": 38
   },
   "先進製程": {
-    "first_promoted": "2026-12-07",
+    "first_promoted": "2026-12-29",
     "total_count": 36
   },
   "提振": {
@@ -872,8 +872,8 @@
     "total_count": 34
   },
   "創意": {
-    "first_promoted": "2026-11-19",
-    "total_count": 35
+    "first_promoted": "2026-12-29",
+    "total_count": 41
   },
   "限空令": {
     "first_promoted": "2026-11-19",
@@ -1188,8 +1188,8 @@
     "total_count": 32
   },
   "Content": {
-    "first_promoted": "2026-12-18",
-    "total_count": 32
+    "first_promoted": "2026-12-29",
+    "total_count": 38
   },
   "評論": {
     "first_promoted": "2026-12-12",
@@ -1248,8 +1248,8 @@
     "total_count": 30
   },
   "Financial": {
-    "first_promoted": "2026-12-23",
-    "total_count": 38
+    "first_promoted": "2026-12-29",
+    "total_count": 30
   },
   "財經皓角": {
     "first_promoted": "2026-12-17",
@@ -1320,20 +1320,20 @@
     "total_count": 34
   },
   "晶片管制": {
-    "first_promoted": "2026-12-28",
-    "total_count": 46
+    "first_promoted": "2026-12-29",
+    "total_count": 34
   },
   "出口管制": {
-    "first_promoted": "2026-12-26",
-    "total_count": 40
+    "first_promoted": "2026-12-29",
+    "total_count": 32
   },
   "管制法案": {
     "first_promoted": "2026-12-23",
     "total_count": 40
   },
   "AASTOCKS": {
-    "first_promoted": "2026-12-27",
-    "total_count": 34
+    "first_promoted": "2026-12-29",
+    "total_count": 56
   },
   "國半導體": {
     "first_promoted": "2026-12-23",
@@ -1412,8 +1412,8 @@
     "total_count": 32
   },
   "封關": {
-    "first_promoted": "2026-12-28",
-    "total_count": 48
+    "first_promoted": "2026-12-29",
+    "total_count": 30
   },
   "晶片法案": {
     "first_promoted": "2026-12-28",
@@ -1426,5 +1426,13 @@
   "一度跌": {
     "first_promoted": "2026-12-28",
     "total_count": 30
+  },
+  "古巴": {
+    "first_promoted": "2026-12-29",
+    "total_count": 84
+  },
+  "倒數": {
+    "first_promoted": "2026-12-29",
+    "total_count": 42
   }
 }
