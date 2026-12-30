@@ -216,8 +216,8 @@
     "total_count": 32
   },
   "熱門": {
-    "first_promoted": "2026-11-03",
-    "total_count": 32
+    "first_promoted": "2026-12-30",
+    "total_count": 40
   },
   "加劇": {
     "first_promoted": "2026-11-03",
@@ -260,12 +260,12 @@
     "total_count": 34
   },
   "重要": {
-    "first_promoted": "2026-12-23",
-    "total_count": 40
+    "first_promoted": "2026-12-30",
+    "total_count": 34
   },
   "曝光": {
-    "first_promoted": "2026-10-06",
-    "total_count": 40
+    "first_promoted": "2026-12-30",
+    "total_count": 50
   },
   "航太": {
     "first_promoted": "2026-10-07",
@@ -352,8 +352,8 @@
     "total_count": 76
   },
   "穩定": {
-    "first_promoted": "2026-10-13",
-    "total_count": 40
+    "first_promoted": "2026-12-30",
+    "total_count": 32
   },
   "學者獲": {
     "first_promoted": "2026-10-13",
@@ -564,8 +564,8 @@
     "total_count": 36
   },
   "監管": {
-    "first_promoted": "2026-11-06",
-    "total_count": 34
+    "first_promoted": "2026-12-30",
+    "total_count": 30
   },
   "補跌": {
     "first_promoted": "2026-10-25",
@@ -1332,8 +1332,8 @@
     "total_count": 40
   },
   "AASTOCKS": {
-    "first_promoted": "2026-12-29",
-    "total_count": 56
+    "first_promoted": "2026-12-30",
+    "total_count": 32
   },
   "國半導體": {
     "first_promoted": "2026-12-23",
@@ -1392,12 +1392,12 @@
     "total_count": 30
   },
   "cc": {
-    "first_promoted": "2026-12-28",
-    "total_count": 32
+    "first_promoted": "2026-12-30",
+    "total_count": 36
   },
   "vocus": {
-    "first_promoted": "2026-12-28",
-    "total_count": 34
+    "first_promoted": "2026-12-30",
+    "total_count": 41
   },
   "雲林": {
     "first_promoted": "2026-12-26",
@@ -1412,8 +1412,8 @@
     "total_count": 32
   },
   "封關": {
-    "first_promoted": "2026-12-29",
-    "total_count": 30
+    "first_promoted": "2026-12-30",
+    "total_count": 36
   },
   "晶片法案": {
     "first_promoted": "2026-12-28",
@@ -1434,5 +1434,9 @@
   "倒數": {
     "first_promoted": "2026-12-29",
     "total_count": 42
+  },
+  "公告": {
+    "first_promoted": "2026-12-30",
+    "total_count": 30
   }
 }

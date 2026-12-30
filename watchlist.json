@@ -300,9 +300,9 @@
     "days_seen": 1
   },
   "日股收": {
-    "last_seen": "2026-06-25",
-    "total_count": 8,
-    "days_seen": 1
+    "last_seen": "2026-12-30",
+    "total_count": 22,
+    "days_seen": 2
   },
   "運算": {
     "last_seen": "2026-06-25",
@@ -383,11 +383,6 @@
     "last_seen": "2026-06-30",
     "total_count": 10,
     "days_seen": 1
-  },
-  "公告": {
-    "last_seen": "2026-12-26",
-    "total_count": 20,
-    "days_seen": 2
   },
   "美股三大指數": {
     "last_seen": "2026-09-16",
@@ -5405,9 +5400,9 @@
     "days_seen": 1
   },
   "可望": {
-    "last_seen": "2026-10-13",
-    "total_count": 12,
-    "days_seen": 1
+    "last_seen": "2026-12-30",
+    "total_count": 22,
+    "days_seen": 2
   },
   "微觀": {
     "last_seen": "2026-10-13",
@@ -5542,11 +5537,6 @@
   "盤中跌": {
     "last_seen": "2026-11-25",
     "total_count": 24,
-    "days_seen": 2
-  },
-  "曝光": {
-    "last_seen": "2026-12-21",
-    "total_count": 28,
     "days_seen": 2
   },
   "高於": {
@@ -6330,14 +6320,14 @@
     "days_seen": 1
   },
   "櫃買": {
-    "last_seen": "2026-11-20",
-    "total_count": 16,
-    "days_seen": 2
+    "last_seen": "2026-12-30",
+    "total_count": 26,
+    "days_seen": 3
   },
   "哪些": {
-    "last_seen": "2026-10-28",
-    "total_count": 8,
-    "days_seen": 1
+    "last_seen": "2026-12-30",
+    "total_count": 22,
+    "days_seen": 2
   },
   "回流": {
     "last_seen": "2026-10-28",
@@ -6695,9 +6685,9 @@
     "days_seen": 1
   },
   "概念股集體": {
-    "last_seen": "2026-12-22",
-    "total_count": 20,
-    "days_seen": 2
+    "last_seen": "2026-12-30",
+    "total_count": 28,
+    "days_seen": 3
   },
   "避險需求": {
     "last_seen": "2026-11-02",
@@ -6730,9 +6720,9 @@
     "days_seen": 1
   },
   "科技股賣壓": {
-    "last_seen": "2026-11-03",
-    "total_count": 14,
-    "days_seen": 1
+    "last_seen": "2026-12-30",
+    "total_count": 22,
+    "days_seen": 2
   },
   "美期中選舉": {
     "last_seen": "2026-11-03",
@@ -6972,11 +6962,6 @@
   "先進記憶體": {
     "last_seen": "2026-11-07",
     "total_count": 26,
-    "days_seen": 1
-  },
-  "監管": {
-    "last_seen": "2026-11-07",
-    "total_count": 18,
     "days_seen": 1
   },
   "海嘯": {
@@ -7564,11 +7549,6 @@
     "total_count": 24,
     "days_seen": 1
   },
-  "穩定": {
-    "last_seen": "2026-11-21",
-    "total_count": 22,
-    "days_seen": 1
-  },
   "市值蒸發": {
     "last_seen": "2026-11-21",
     "total_count": 18,
@@ -7965,9 +7945,9 @@
     "days_seen": 1
   },
   "績效": {
-    "last_seen": "2026-11-27",
-    "total_count": 10,
-    "days_seen": 1
+    "last_seen": "2026-12-30",
+    "total_count": 28,
+    "days_seen": 2
   },
   "將出席台積電": {
     "last_seen": "2026-11-27",
@@ -8165,11 +8145,6 @@
     "days_seen": 1
   },
   "回顧": {
-    "last_seen": "2026-12-02",
-    "total_count": 14,
-    "days_seen": 1
-  },
-  "熱門": {
     "last_seen": "2026-12-02",
     "total_count": 14,
     "days_seen": 1
@@ -8615,9 +8590,9 @@
     "days_seen": 1
   },
   "逆風": {
-    "last_seen": "2026-12-22",
-    "total_count": 18,
-    "days_seen": 2
+    "last_seen": "2026-12-30",
+    "total_count": 28,
+    "days_seen": 3
   },
   "分散": {
     "last_seen": "2026-12-09",
@@ -9469,11 +9444,6 @@
     "total_count": 10,
     "days_seen": 1
   },
-  "重要": {
-    "last_seen": "2026-12-29",
-    "total_count": 20,
-    "days_seen": 2
-  },
   "公文": {
     "last_seen": "2026-12-25",
     "total_count": 10,
@@ -9664,11 +9634,6 @@
     "total_count": 28,
     "days_seen": 1
   },
-  "vocus": {
-    "last_seen": "2026-12-29",
-    "total_count": 25,
-    "days_seen": 1
-  },
   "傳媒": {
     "last_seen": "2026-12-29",
     "total_count": 21,
@@ -9682,11 +9647,6 @@
   "電子盤": {
     "last_seen": "2026-12-29",
     "total_count": 20,
-    "days_seen": 1
-  },
-  "cc": {
-    "last_seen": "2026-12-29",
-    "total_count": 18,
     "days_seen": 1
   },
   "大型科技股": {
@@ -9715,9 +9675,9 @@
     "days_seen": 1
   },
   "十大": {
-    "last_seen": "2026-12-29",
-    "total_count": 12,
-    "days_seen": 1
+    "last_seen": "2026-12-30",
+    "total_count": 22,
+    "days_seen": 2
   },
   "勒索": {
     "last_seen": "2026-12-29",
@@ -9732,6 +9692,61 @@
   "造好": {
     "last_seen": "2026-12-29",
     "total_count": 10,
+    "days_seen": 1
+  },
+  "年度": {
+    "last_seen": "2026-12-30",
+    "total_count": 24,
+    "days_seen": 1
+  },
+  "古巴": {
+    "last_seen": "2026-12-30",
+    "total_count": 22,
+    "days_seen": 1
+  },
+  "熱門台股": {
+    "last_seen": "2026-12-30",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "遭調節": {
+    "last_seen": "2026-12-30",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "封關前": {
+    "last_seen": "2026-12-30",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "比較": {
+    "last_seen": "2026-12-30",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "法案": {
+    "last_seen": "2026-12-30",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "續升": {
+    "last_seen": "2026-12-30",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "KOSPI": {
+    "last_seen": "2026-12-30",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "熱門台股榜": {
+    "last_seen": "2026-12-30",
+    "total_count": 8,
+    "days_seen": 1
+  },
+  "半導體供應": {
+    "last_seen": "2026-12-30",
+    "total_count": 8,
     "days_seen": 1
   }
 }
