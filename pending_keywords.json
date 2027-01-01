@@ -388,8 +388,8 @@
     "total_count": 36
   },
   "來最": {
-    "first_promoted": "2026-11-21",
-    "total_count": 42
+    "first_promoted": "2027-01-01",
+    "total_count": 38
   },
   "開高走": {
     "first_promoted": "2026-10-14",
@@ -856,8 +856,8 @@
     "total_count": 38
   },
   "管制": {
-    "first_promoted": "2026-12-27",
-    "total_count": 52
+    "first_promoted": "2027-01-01",
+    "total_count": 32
   },
   "盤後大漲": {
     "first_promoted": "2026-11-18",
@@ -1332,8 +1332,8 @@
     "total_count": 40
   },
   "AASTOCKS": {
-    "first_promoted": "2026-12-30",
-    "total_count": 32
+    "first_promoted": "2027-01-01",
+    "total_count": 33
   },
   "國半導體": {
     "first_promoted": "2026-12-23",
@@ -1392,12 +1392,12 @@
     "total_count": 30
   },
   "cc": {
-    "first_promoted": "2026-12-30",
-    "total_count": 36
+    "first_promoted": "2027-01-01",
+    "total_count": 32
   },
   "vocus": {
-    "first_promoted": "2026-12-30",
-    "total_count": 41
+    "first_promoted": "2027-01-01",
+    "total_count": 37
   },
   "雲林": {
     "first_promoted": "2026-12-26",
@@ -1412,8 +1412,8 @@
     "total_count": 32
   },
   "封關": {
-    "first_promoted": "2026-12-31",
-    "total_count": 164
+    "first_promoted": "2027-01-01",
+    "total_count": 144
   },
   "晶片法案": {
     "first_promoted": "2026-12-28",
@@ -1440,8 +1440,8 @@
     "total_count": 30
   },
   "封關日": {
-    "first_promoted": "2026-12-31",
-    "total_count": 66
+    "first_promoted": "2027-01-01",
+    "total_count": 64
   },
   "萬點": {
     "first_promoted": "2026-12-31",
@@ -1462,5 +1462,25 @@
   "半日市": {
     "first_promoted": "2026-12-31",
     "total_count": 34
+  },
+  "股封關": {
+    "first_promoted": "2027-01-01",
+    "total_count": 74
+  },
+  "元旦": {
+    "first_promoted": "2027-01-01",
+    "total_count": 56
+  },
+  "連跌": {
+    "first_promoted": "2027-01-01",
+    "total_count": 30
+  },
+  "價飆": {
+    "first_promoted": "2027-01-01",
+    "total_count": 38
+  },
+  "外資提款": {
+    "first_promoted": "2027-01-01",
+    "total_count": 38
   }
 }

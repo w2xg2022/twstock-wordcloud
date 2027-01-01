@@ -284,11 +284,6 @@
     "total_count": 10,
     "days_seen": 1
   },
-  "價飆": {
-    "last_seen": "2026-09-12",
-    "total_count": 22,
-    "days_seen": 2
-  },
   "智邦": {
     "last_seen": "2026-06-25",
     "total_count": 10,
@@ -3855,9 +3850,9 @@
     "days_seen": 3
   },
   "自主": {
-    "last_seen": "2026-09-20",
-    "total_count": 10,
-    "days_seen": 1
+    "last_seen": "2027-01-01",
+    "total_count": 20,
+    "days_seen": 2
   },
   "美債": {
     "last_seen": "2026-09-20",
@@ -6734,11 +6729,6 @@
     "total_count": 12,
     "days_seen": 1
   },
-  "外資提款": {
-    "last_seen": "2026-12-12",
-    "total_count": 24,
-    "days_seen": 2
-  },
   "盤重挫": {
     "last_seen": "2026-11-03",
     "total_count": 10,
@@ -7989,11 +7979,6 @@
     "total_count": 20,
     "days_seen": 1
   },
-  "來最": {
-    "last_seen": "2026-11-28",
-    "total_count": 18,
-    "days_seen": 1
-  },
   "穩市": {
     "last_seen": "2026-11-30",
     "total_count": 24,
@@ -8130,9 +8115,9 @@
     "days_seen": 1
   },
   "回顧": {
-    "last_seen": "2026-12-02",
-    "total_count": 14,
-    "days_seen": 1
+    "last_seen": "2027-01-01",
+    "total_count": 24,
+    "days_seen": 2
   },
   "發出起漲訊號": {
     "last_seen": "2026-12-02",
@@ -8964,11 +8949,6 @@
     "total_count": 10,
     "days_seen": 1
   },
-  "連跌": {
-    "last_seen": "2026-12-17",
-    "total_count": 10,
-    "days_seen": 1
-  },
   "半導體技術": {
     "last_seen": "2026-12-17",
     "total_count": 8,
@@ -9060,9 +9040,9 @@
     "days_seen": 1
   },
   "起漲": {
-    "last_seen": "2026-12-19",
-    "total_count": 16,
-    "days_seen": 1
+    "last_seen": "2027-01-01",
+    "total_count": 28,
+    "days_seen": 2
   },
   "股異動丨": {
     "last_seen": "2026-12-19",
@@ -9620,9 +9600,9 @@
     "days_seen": 1
   },
   "Quote": {
-    "last_seen": "2026-12-29",
-    "total_count": 16,
-    "days_seen": 1
+    "last_seen": "2027-01-01",
+    "total_count": 26,
+    "days_seen": 2
   },
   "Golbal": {
     "last_seen": "2026-12-29",
@@ -9709,26 +9689,6 @@
     "total_count": 8,
     "days_seen": 1
   },
-  "元旦": {
-    "last_seen": "2026-12-31",
-    "total_count": 22,
-    "days_seen": 1
-  },
-  "AASTOCKS": {
-    "last_seen": "2026-12-31",
-    "total_count": 22,
-    "days_seen": 1
-  },
-  "vocus": {
-    "last_seen": "2026-12-31",
-    "total_count": 18,
-    "days_seen": 1
-  },
-  "cc": {
-    "last_seen": "2026-12-31",
-    "total_count": 18,
-    "days_seen": 1
-  },
   "先進製程": {
     "last_seen": "2026-12-31",
     "total_count": 16,
@@ -9754,11 +9714,6 @@
     "total_count": 14,
     "days_seen": 1
   },
-  "管制": {
-    "last_seen": "2026-12-31",
-    "total_count": 14,
-    "days_seen": 1
-  },
   "經濟數據": {
     "last_seen": "2026-12-31",
     "total_count": 12,
@@ -9776,6 +9731,76 @@
   },
   "開局": {
     "last_seen": "2026-12-31",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "全年漲": {
+    "last_seen": "2027-01-01",
+    "total_count": 26,
+    "days_seen": 1
+  },
+  "就是": {
+    "last_seen": "2027-01-01",
+    "total_count": 24,
+    "days_seen": 1
+  },
+  "收官": {
+    "last_seen": "2027-01-01",
+    "total_count": 18,
+    "days_seen": 1
+  },
+  "中國半導體": {
+    "last_seen": "2027-01-01",
+    "total_count": 16,
+    "days_seen": 1
+  },
+  "十大": {
+    "last_seen": "2027-01-01",
+    "total_count": 14,
+    "days_seen": 1
+  },
+  "戰火恐再起": {
+    "last_seen": "2027-01-01",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "出口管制": {
+    "last_seen": "2027-01-01",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "元旦升旗": {
+    "last_seen": "2027-01-01",
+    "total_count": 12,
+    "days_seen": 1
+  },
+  "中國製造": {
+    "last_seen": "2027-01-01",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "股名單": {
+    "last_seen": "2027-01-01",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "績效": {
+    "last_seen": "2027-01-01",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "高息": {
+    "last_seen": "2027-01-01",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "先看": {
+    "last_seen": "2027-01-01",
+    "total_count": 10,
+    "days_seen": 1
+  },
+  "公告": {
+    "last_seen": "2027-01-01",
     "total_count": 10,
     "days_seen": 1
   }
